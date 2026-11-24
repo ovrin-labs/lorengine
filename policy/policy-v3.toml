@@ -1,0 +1,1102 @@
+schema = "lorengine.policy/v3"
+
+[engine]
+default = "never"
+max_embed_bytes = 524288
+max_kernel_files = 20000
+max_kernel_bytes = 134217728
+embed_extensions = ["rs", "zig", "py", "ts", "tsx", "js", "jsx", "svelte", "css", "sh", "ex", "exs", "kt", "c", "h", "cpp", "hpp", "qml", "md", "txt", "toml", "json", "yaml", "yml", "rst", "org", "adoc"]
+embed_names = ["README", "LICENSE", "Makefile", "STATUS", "AGENTS.md"]
+
+[[rule]]
+id = "never-target"
+action = "never"
+side = "working"
+place = "any:**/target/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-node_modules"
+action = "never"
+side = "working"
+place = "any:**/node_modules/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-vendor"
+action = "never"
+side = "working"
+place = "any:**/vendor/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-vendored"
+action = "never"
+side = "working"
+place = "any:**/vendored/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-dist"
+action = "never"
+side = "working"
+place = "any:**/dist/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-build"
+action = "never"
+side = "working"
+place = "any:**/build/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-.git"
+action = "never"
+side = "working"
+place = "any:**/.git/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-.cache"
+action = "never"
+side = "working"
+place = "any:**/.cache/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-cache"
+action = "never"
+side = "working"
+place = "any:**/cache/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-logs"
+action = "never"
+side = "working"
+place = "any:**/logs/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-legacy"
+action = "never"
+side = "working"
+place = "any:**/legacy/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-archive"
+action = "never"
+side = "working"
+place = "any:**/archive/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-archives"
+action = "never"
+side = "working"
+place = "any:**/archives/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-models"
+action = "never"
+side = "working"
+place = "any:**/models/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-weights"
+action = "never"
+side = "working"
+place = "any:**/weights/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-results"
+action = "never"
+side = "working"
+place = "any:**/results/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-dumps"
+action = "never"
+side = "working"
+place = "any:**/dumps/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-training"
+action = "never"
+side = "working"
+place = "any:**/training/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-__pycache__"
+action = "never"
+side = "working"
+place = "any:**/__pycache__/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-ComfyUI"
+action = "never"
+side = "working"
+place = "any:**/ComfyUI/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-DaVinci-Resolve"
+action = "never"
+side = "working"
+place = "any:**/DaVinci Resolve/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-davinci_resolve"
+action = "never"
+side = "working"
+place = "any:**/davinci_resolve/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-qream_legacy"
+action = "never"
+side = "working"
+place = "any:**/qream_legacy/**"
+reason = "Regenerable, legacy or payload material is outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-mp4"
+action = "never"
+side = "working"
+place = "any:**/*.mp4"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-mkv"
+action = "never"
+side = "working"
+place = "any:**/*.mkv"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-mov"
+action = "never"
+side = "working"
+place = "any:**/*.mov"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-webm"
+action = "never"
+side = "working"
+place = "any:**/*.webm"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-mp3"
+action = "never"
+side = "working"
+place = "any:**/*.mp3"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-wav"
+action = "never"
+side = "working"
+place = "any:**/*.wav"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-flac"
+action = "never"
+side = "working"
+place = "any:**/*.flac"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-png"
+action = "never"
+side = "working"
+place = "any:**/*.png"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-jpg"
+action = "never"
+side = "working"
+place = "any:**/*.jpg"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-jpeg"
+action = "never"
+side = "working"
+place = "any:**/*.jpeg"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-gif"
+action = "never"
+side = "working"
+place = "any:**/*.gif"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-zip"
+action = "never"
+side = "working"
+place = "any:**/*.zip"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-tar"
+action = "never"
+side = "working"
+place = "any:**/*.tar"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-gz"
+action = "never"
+side = "working"
+place = "any:**/*.gz"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-gguf"
+action = "never"
+side = "working"
+place = "any:**/*.gguf"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-safetensors"
+action = "never"
+side = "working"
+place = "any:**/*.safetensors"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-onnx"
+action = "never"
+side = "working"
+place = "any:**/*.onnx"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-bin"
+action = "never"
+side = "working"
+place = "any:**/*.bin"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-so"
+action = "never"
+side = "working"
+place = "any:**/*.so"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-pdf"
+action = "never"
+side = "working"
+place = "any:**/*.pdf"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-sqlite"
+action = "never"
+side = "working"
+place = "any:**/*.sqlite"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-db"
+action = "never"
+side = "working"
+place = "any:**/*.db"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-log"
+action = "never"
+side = "working"
+place = "any:**/*.log"
+reason = "Media, binary and log payloads are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-hidden"
+action = "never"
+side = "working"
+place = "any:**/.*/**"
+reason = "Hidden tooling and settings are outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-archive-role"
+action = "never"
+side = "working"
+place = "root:archive/**"
+reason = "The archive is preserved history, outside the kernel."
+prune = true
+
+[[rule]]
+id = "namespace-manifest"
+action = "embed"
+side = "working"
+place = "home:ovrin.build.json"
+reason = "The manifest declares the namespace."
+
+[[rule]]
+id = "embed-constitution"
+action = "embed"
+side = "working"
+place = "root:constitution/**/*.{md,txt,toml,json,yaml,yml,rs,py,sh,qml,rst,org,adoc}"
+reason = "Current governed text belongs to the kernel."
+
+[[rule]]
+id = "embed-governance"
+action = "embed"
+side = "working"
+place = "root:governance/**/*.{md,txt,toml,json,yaml,yml,rs,py,sh,qml,rst,org,adoc}"
+reason = "Current governed text belongs to the kernel."
+
+[[rule]]
+id = "embed-docs"
+action = "embed"
+side = "working"
+place = "root:docs/**/*.{md,txt,toml,json,yaml,yml,rs,py,sh,qml,rst,org,adoc}"
+reason = "Current governed text belongs to the kernel."
+
+[[rule]]
+id = "project-source"
+action = "embed"
+side = "working"
+place = "project:*/**/*.{rs,zig,py,ts,tsx,js,jsx,svelte,css,sh,ex,exs,kt,c,h,cpp,hpp,qml,md,txt,toml,json,yaml,yml}"
+reason = "Current project source and documents belong to the kernel."
+
+[[rule]]
+id = "campaign-OUTCOME-md"
+action = "embed"
+side = "working"
+place = "root:memory/runs/**/OUTCOME.md"
+reason = "Campaign outcome and close records belong to the kernel."
+override_parent = true
+
+[[rule]]
+id = "campaign-DEPLOYMENT_ORDER-md"
+action = "embed"
+side = "working"
+place = "root:memory/runs/**/DEPLOYMENT_ORDER.md"
+reason = "Campaign outcome and close records belong to the kernel."
+override_parent = true
+
+[[rule]]
+id = "campaign-STATE_OF_PLAY-md"
+action = "embed"
+side = "working"
+place = "root:memory/runs/**/STATE_OF_PLAY.md"
+reason = "Campaign outcome and close records belong to the kernel."
+override_parent = true
+
+[[rule]]
+id = "campaign-status-md"
+action = "embed"
+side = "working"
+place = "root:memory/runs/**/status.md"
+reason = "Campaign outcome and close records belong to the kernel."
+override_parent = true
+
+[[rule]]
+id = "campaign-STATUS"
+action = "embed"
+side = "working"
+place = "root:memory/runs/**/STATUS*"
+reason = "Campaign outcome and close records belong to the kernel."
+override_parent = true
+
+[[rule]]
+id = "campaign-ROADMAP-md"
+action = "embed"
+side = "working"
+place = "root:memory/runs/**/ROADMAP.md"
+reason = "Campaign outcome and close records belong to the kernel."
+override_parent = true
+
+[[rule]]
+id = "campaign-CLOSE-json"
+action = "embed"
+side = "working"
+place = "root:memory/runs/**/CLOSE.json"
+reason = "Campaign outcome and close records belong to the kernel."
+override_parent = true
+
+[[rule]]
+id = "campaign-FINAL_ACCEPTANCE_PACKET-md"
+action = "embed"
+side = "working"
+place = "root:memory/runs/**/FINAL_ACCEPTANCE_PACKET.md"
+reason = "Campaign outcome and close records belong to the kernel."
+override_parent = true
+
+[[rule]]
+id = "campaign-root-records"
+action = "embed"
+side = "working"
+place = "root:memory/runs/*/*/*.{md,json}"
+reason = "A campaign's own top-level records (what it was asked, decided and delivered) belong to the kernel; its work and report trees stay listed."
+override_parent = true
+
+[[rule]]
+id = "campaign-tools-source"
+action = "embed"
+side = "working"
+place = "root:memory/runs/*/*/tools/*"
+reason = "A campaign's own tools are first-party tool source (OC-03 result 3); its source files and described scripts are read, not its data."
+override_parent = true
+scripts = true
+
+[[rule]]
+id = "skill-scripts"
+action = "embed"
+side = "working"
+place = "root:governance/skills/*/scripts/**"
+reason = "A skill's scripts are part of the skill (OC-03 result 5); its source files and described scripts are read."
+override_parent = true
+scripts = true
+
+[[rule]]
+id = "campaign-guides"
+action = "embed"
+side = "working"
+place = "root:memory/runs/*/*/**/{README,SETUP,GUIDE,INSTALL,HOWTO,HANDOFF}*.md"
+reason = "A guide, setup or hand-off document inside a campaign is an authored packet record (his 5 Oct kernel: outcomes, roadmaps, status and packets); a question about the thing it sets up brings back the guide."
+override_parent = true
+
+[[rule]]
+id = "never-campaign-guides-in-records"
+action = "never"
+side = "working"
+place = "root:memory/runs/*/*/**/{wave*,work,reports,reviews,research,scratch,strategy,triage,evidence,artifacts,inputs,input,personal,private,chats,files,archive,cases}/**/{README,SETUP,GUIDE,INSTALL,HOWTO,HANDOFF}*.md"
+reason = "Guides inside waves, evidence, inputs, copies, captured files and personal folders stay where his kernel lists them by name only, or out."
+prune = true
+override_parent = true
+
+[[rule]]
+id = "home-local-bin-copies"
+action = "never"
+side = "working"
+place = "home:.local/bin/{*.bak,*.bak-*,*.bak.*,*predecessor*,*.prev-*,*.orig}"
+reason = "A kept copy of an installed script is history; the current script is the one without the suffix."
+prune = true
+
+[[rule]]
+id = "home-local-bin-scripts"
+action = "embed"
+side = "working"
+place = "home:.local/bin/*"
+reason = "His first-party installed scripts are each tool's current source (OC-03 result 3); only scripts that say what they are enter, never links, copies, binaries or generated wrappers."
+override_parent = true
+hidden = true
+scripts = true
+
+[[rule]]
+id = "campaign-spec-records"
+action = "embed"
+side = "working"
+place = "root:memory/runs/*/*/spec/**/*.{md,json}"
+reason = "A campaign's specification folder states what it builds; a question about a specification brings back the specification itself ."
+override_parent = true
+
+[[rule]]
+id = "never-campaign-spec-quotes"
+prune = true
+action = "never"
+side = "working"
+place = "root:memory/runs/*/*/spec/**/*[qQ][uU][oO][tT][eE]*"
+reason = "His quoted words stay on his private side."
+
+[[rule]]
+id = "never-campaign-spec-his-words"
+prune = true
+action = "never"
+side = "working"
+place = "root:memory/runs/*/*/spec/**/*[hH][iI][sS][_-][wW][oO][rR][dD][sS]*"
+reason = "His quoted words stay on his private side."
+
+[[rule]]
+id = "never-campaign-spec-transcripts"
+prune = true
+action = "never"
+side = "working"
+place = "root:memory/runs/*/*/spec/**/*[tT][rR][aA][nN][sS][cC][rR][iI][pP][tT]*"
+reason = "Transcripts of his words are read only by their private readers."
+
+[[rule]]
+id = "list-campaign-revision-copies"
+boundary = true
+prune = true
+action = "list_only"
+side = "working"
+place = "root:memory/runs/*/*/**/{preparation-revisions,revisions,preserved,_superseded,*before*}/**"
+reason = "Revision snapshots are copies of a campaign's records; the current record is the campaign's own, so the copies are located by name only."
+
+[[rule]]
+id = "list-campaign-proof-copies"
+boundary = true
+prune = true
+action = "list_only"
+side = "working"
+place = "root:memory/runs/*/*/**/{proof-cases,canonproof,probe,probe-*,done/packfaults-*,done/identitymatch-*}/**"
+reason = "Proof cases and probes carry copies of campaign records; they are located by name only."
+
+[[rule]]
+id = "list-campaign-pack-copies"
+boundary = true
+prune = true
+action = "list_only"
+side = "working"
+place = "root:memory/runs/*/*/**/{switch/packs,prepared/campaigns,native/campaigns,frozen}/**"
+reason = "Pack copies of another campaign's records are located by name only; the campaign's own folder holds the current record."
+
+[[rule]]
+id = "list-research-campaign-records"
+prune = true
+action = "list_only"
+side = "working"
+place = "root:memory/runs/research/*/*.{md,json}"
+reason = "Research reports are located by name without reading their contents."
+override_parent = true
+
+[[rule]]
+id = "never-campaign-quotes"
+prune = true
+action = "never"
+side = "working"
+place = "root:memory/runs/*/*/*[qQ][uU][oO][tT][eE]*"
+reason = "His quoted words stay on his private side."
+
+[[rule]]
+id = "never-campaign-his-words"
+prune = true
+action = "never"
+side = "working"
+place = "root:memory/runs/*/*/*[hH][iI][sS][_-][wW][oO][rR][dD][sS]*"
+reason = "His quoted words stay on his private side."
+
+[[rule]]
+id = "never-campaign-transcripts"
+prune = true
+action = "never"
+side = "working"
+place = "root:memory/runs/*/*/*[tT][rR][aA][nN][sS][cC][rR][iI][pP][tT]*"
+reason = "Transcripts of his words are read only by their private readers."
+
+[[rule]]
+id = "list-reports"
+prune = true
+action = "list_only"
+side = "working"
+place = "root:memory/**/reports/**"
+reason = "Record names locate evidence without reading its contents."
+
+[[rule]]
+id = "list-reviews"
+prune = true
+action = "list_only"
+side = "working"
+place = "root:memory/**/reviews/**"
+reason = "Record names locate evidence without reading its contents."
+
+[[rule]]
+id = "list-work"
+prune = true
+action = "list_only"
+side = "working"
+place = "root:memory/**/work/**"
+reason = "Record names locate evidence without reading its contents."
+
+[[rule]]
+id = "list-scratch"
+prune = true
+action = "list_only"
+side = "working"
+place = "root:memory/**/scratch/**"
+reason = "Record names locate evidence without reading its contents."
+
+[[rule]]
+id = "list-research"
+prune = true
+action = "list_only"
+side = "working"
+place = "root:memory/**/research/**"
+reason = "Record names locate evidence without reading its contents."
+
+[[rule]]
+id = "list-strategy"
+prune = true
+action = "list_only"
+side = "working"
+place = "root:memory/**/strategy/**"
+reason = "Record names locate evidence without reading its contents."
+
+[[rule]]
+id = "list-triage"
+prune = true
+action = "list_only"
+side = "working"
+place = "root:memory/**/triage/**"
+reason = "Record names locate evidence without reading its contents."
+
+[[rule]]
+id = "stratum-readme"
+override_parent = true
+action = "embed"
+side = "working"
+place = "root:stratum/**/README*"
+reason = "Only substrate contracts belong to the kernel."
+
+[[rule]]
+id = "stratum-manifest"
+override_parent = true
+action = "embed"
+side = "working"
+place = "root:stratum/**/*manifest*"
+reason = "Only substrate contracts belong to the kernel."
+
+[[rule]]
+id = "stratum-payload"
+action = "never"
+side = "working"
+place = "root:stratum/**"
+reason = "Substrate payload is outside the kernel."
+
+[[rule]]
+id = "private-claude"
+action = "embed"
+side = "private"
+place = "home:.claude/projects/**/*.jsonl"
+reason = "His words are read through their native private reader."
+override_parent = true
+
+[[rule]]
+id = "private-codex"
+action = "embed"
+side = "private"
+place = "home:.codex/sessions/**/*.jsonl"
+reason = "His words are read through their native private reader."
+override_parent = true
+
+[[rule]]
+id = "private-opencode"
+action = "embed"
+side = "private"
+place = "home:.local/share/opencode/**"
+reason = "His words are read through their native private reader."
+override_parent = true
+
+[[rule]]
+id = "private-chatgpt"
+action = "embed"
+side = "private"
+place = "root:memory/chat/**"
+reason = "His words are read through their native private reader."
+override_parent = true
+
+[[rule]]
+id = "private-voxtype"
+action = "embed"
+side = "private"
+place = "home:.local/share/voxtype/meetings/**/transcript.json"
+reason = "His words are read through their native private reader."
+override_parent = true
+
+[[rule]]
+id = "private-corrected_voice"
+action = "embed"
+side = "private"
+place = "root:memory/voice/**/transcript*"
+reason = "His words are read through their native private reader."
+override_parent = true
+
+[[rule]]
+id = "never-jsonl"
+action = "never"
+side = "working"
+place = "any:**/*.jsonl"
+reason = "Raw session logs are excluded outside private readers."
+
+[[private_source]]
+kind = "claude"
+place = "home:.claude/projects/**/*.jsonl"
+
+[[private_source]]
+kind = "codex"
+place = "home:.codex/sessions/**/*.jsonl"
+
+[[private_source]]
+kind = "opencode"
+place = "home:.local/share/opencode/**"
+
+[[private_source]]
+kind = "chatgpt"
+place = "root:memory/chat/**"
+
+[[private_source]]
+kind = "voxtype"
+place = "home:.local/share/voxtype/meetings/**/transcript.json"
+
+[[private_source]]
+kind = "corrected_voice"
+place = "root:memory/voice/**"
+
+[[rule]]
+id = "list-research-reports"
+action = "list_only"
+side = "working"
+place = "root:citium/research/**"
+prune = true
+reason = "Research reports are located by name without reading their contents."
+
+[[rule]]
+id = "list-upstream"
+action = "list_only"
+side = "working"
+place = "any:**/upstream/**"
+prune = true
+reason = "Upstream forks are listed without processing their source."
+
+# Native locations observed by the seven-kind reader census; roles survive renumbering.
+[[private_source]]
+kind = "chatgpt"
+place = "home:Documents/chatgpt-web-export/**"
+
+[[private_source]]
+kind = "corrected_voice"
+place = "root:memory/runs/voice/**"
+
+[[private_source]]
+kind = "voice_ledger"
+place = "root:memory/voice/**"
+
+[[private_source]]
+kind = "voice_ledger"
+place = "root:memory/runs/voice/**"
+
+[[rule]]
+id = "never-backup-shadow"
+action = "never"
+side = "working"
+place = "any:**/backup*/**"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-proof-shadow"
+action = "never"
+side = "working"
+place = "any:**/proof/**"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-fixtures-shadow"
+action = "never"
+side = "working"
+place = "any:**/fixtures/**"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-snapshots-shadow"
+action = "never"
+side = "working"
+place = "any:**/snapshots/**"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-snapshot-shadow"
+action = "never"
+side = "working"
+place = "any:**/snapshot/**"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-worktrees-shadow"
+action = "never"
+side = "working"
+place = "any:**/worktrees/**"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-trees-shadow"
+action = "never"
+side = "working"
+place = "any:**/trees/**"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-candidate-shadow"
+action = "never"
+side = "working"
+place = "any:**/candidate/**"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-candidates-shadow"
+action = "never"
+side = "working"
+place = "any:**/candidates/**"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-before-shadow"
+action = "never"
+side = "working"
+place = "any:**/*.before*"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-bak-shadow"
+action = "never"
+side = "working"
+place = "any:**/*.bak"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-old-shadow"
+action = "never"
+side = "working"
+place = "any:**/*.old"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-tilde-shadow"
+action = "never"
+side = "working"
+place = "any:**/*~"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-generated-shadow"
+action = "never"
+side = "working"
+place = "any:**/generated/**"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-derived-shadow"
+action = "never"
+side = "working"
+place = "any:**/derived/**"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-venv-shadow"
+action = "never"
+side = "working"
+place = "any:**/venv/**"
+reason = "Regenerable output and preserved copies cannot replace current sources."
+prune = true
+
+[[rule]]
+id = "never-cargo-home-payload"
+action = "never"
+side = "working"
+place = "any:**/cargo-home/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-cargo_home-payload"
+action = "never"
+side = "working"
+place = "any:**/cargo_home/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-target-shared-payload"
+action = "never"
+side = "working"
+place = "any:**/target-shared/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-target_shared-payload"
+action = "never"
+side = "working"
+place = "any:**/target_shared/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-toolchain-payload"
+action = "never"
+side = "working"
+place = "any:**/toolchain/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-toolchains-payload"
+action = "never"
+side = "working"
+place = "any:**/toolchains/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-rustup-payload"
+action = "never"
+side = "working"
+place = "any:**/rustup/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-cargo-home-variants"
+action = "never"
+side = "working"
+place = "any:**/cargo-home*/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-cargo_home-variants"
+action = "never"
+side = "working"
+place = "any:**/cargo_home*/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-cargo-registry"
+action = "never"
+side = "working"
+place = "any:**/.cargo/registry/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-target-variants"
+action = "never"
+side = "working"
+place = "any:**/target-*/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+
+
+[[rule]]
+id = "never-_build"
+action = "never"
+side = "working"
+place = "any:**/_build/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-cmake-build"
+action = "never"
+side = "working"
+place = "any:**/cmake-build-*/**"
+reason = "Dependency caches and compiler/build payloads are regenerable, outside the kernel."
+prune = true
+
+[[rule]]
+id = "never-unreal-DerivedDataCache"
+action = "never"
+side = "working"
+place = "any:**/DerivedDataCache/**"
+reason = "Engine caches, intermediates, saved state and binaries are regenerable, outside the kernel; authored Content stays admitted."
+prune = true
+
+[[rule]]
+id = "never-unreal-Intermediate"
+action = "never"
+side = "working"
+place = "any:**/Intermediate/**"
+reason = "Engine caches, intermediates, saved state and binaries are regenerable, outside the kernel; authored Content stays admitted."
+prune = true
+
+[[rule]]
+id = "never-unreal-Saved"
+action = "never"
+side = "working"
+place = "any:**/Saved/**"
+reason = "Engine caches, intermediates, saved state and binaries are regenerable, outside the kernel; authored Content stays admitted."
+prune = true
+
+[[rule]]
+id = "never-unreal-Binaries"
+action = "never"
+side = "working"
+place = "any:**/Binaries/**"
+reason = "Engine caches, intermediates, saved state and binaries are regenerable, outside the kernel; authored Content stays admitted."
+prune = true

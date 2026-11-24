@@ -1,0 +1,208 @@
+{
+  "primary_anchors": [
+    {
+      "chunk_id": "5ea5b4ce41e6d48e387f4a56c6b5713e01d962f3df9dae00cf75822286b8b042",
+      "file_path": "src/lib.rs",
+      "snippet": {
+        "content": "//! Stable data contracts for indexing and retrieval.\n\nuse std::collections::BTreeMap;\nuse std::path::PathBuf;\n\nuse serde::{Deserialize, Serialize};\n\n/// Logical source corpus. Code and conversation records remain separate\n/// citizens even when queried together.\n#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]\n#[serde(rename_all = \"snake_case\")]",
+        "line_start": 1,
+        "line_end": 11,
+        "is_truncated": false
+      },
+      "score": 0.6985034,
+      "provenance": {
+        "planes": [
+          "lexical",
+          "semantic",
+          "recency",
+          "structural"
+        ],
+        "scores": [
+          1.0,
+          0.24525513,
+          0.99999994,
+          0.8757062
+        ],
+        "reason": "lexical: matched source, corpus; exact phrase | semantic: cosine similarity | recency: modified 0.0h ago | structural: direct structural match; same directory"
+      },
+      "is_authority_anchor": false,
+      "is_conversation": false,
+      "session_id": null,
+      "turn_start": null,
+      "turn_end": null
+    },
+    {
+      "chunk_id": "822cf421d036a201d91abf509ddf4f5b7e7bb53d9768534ec467ab2ddff69624",
+      "file_path": "src/lib.rs",
+      "snippet": {
+        "content": "pub enum Language {\n    Zig,\n    Rust,\n    Python,\n    TypeScript,\n    JavaScript,\n    Svelte,\n    Css,\n    Shell,\n    Elixir,\n    Kotlin,\n    C,\n    Cpp,\n    Markdown,\n    Yaml,\n    Toml,\n    Json,\n    Other(String),\n}\n\n/// A content-addressed unit of searchable source material.\n#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]",
+        "line_start": 32,
+        "line_end": 53,
+        "is_truncated": false
+      },
+      "score": 0.57407373,
+      "provenance": {
+        "planes": [
+          "lexical",
+          "semantic",
+          "recency",
+          "structural"
+        ],
+        "scores": [
+          0.34947273,
+          0.19358975,
+          0.99999994,
+          0.8757062
+        ],
+        "reason": "lexical: matched source | semantic: cosine similarity | recency: modified 0.0h ago | structural: direct structural match; same directory"
+      },
+      "is_authority_anchor": false,
+      "is_conversation": false,
+      "session_id": null,
+      "turn_start": null,
+      "turn_end": null
+    },
+    {
+      "chunk_id": "633b6fe29a69a7dcfe5c03cd66bc785f0c847c468034e7d2b02c0c0f770cfb8a",
+      "file_path": "src/lib.rs",
+      "snippet": {
+        "content": "pub enum CorpusKind {\n    /// Source code and project documentation.\n    Project,\n    /// Approved local conversation/session material.\n    Conversation,\n}\n\n/// Broad content class.\n#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]\n#[serde(rename_all = \"snake_case\")]",
+        "line_start": 12,
+        "line_end": 21,
+        "is_truncated": false
+      },
+      "score": 0.55246323,
+      "provenance": {
+        "planes": [
+          "lexical",
+          "semantic",
+          "recency",
+          "structural"
+        ],
+        "scores": [
+          0.3545294,
+          0.12196527,
+          0.99999994,
+          0.8757062
+        ],
+        "reason": "lexical: matched source | semantic: cosine similarity | recency: modified 0.0h ago | structural: direct structural match; same directory"
+      },
+      "is_authority_anchor": false,
+      "is_conversation": false,
+      "session_id": null,
+      "turn_start": null,
+      "turn_end": null
+    }
+  ],
+  "authority_anchors": [],
+  "supporting_evidence": [],
+  "structural_neighbors": [],
+  "omissions": [
+    {
+      "chunk_id": "560a8ea027028507ec2a7350bf3720ff58660cf4af7e9959b8cbd7fd3ea0cd34",
+      "file_path": "src/lib.rs",
+      "score": 0.51267797,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "7e817f3a632c0c69766cebbb561c4a9e64289bad78e62d0e384287fb5ead0b06",
+      "file_path": "src/lib.rs",
+      "score": 0.5014435,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "0755807b57beaccbcb2aaae2ae501b33e8280dc1c46387d7673b218102cf77dd",
+      "file_path": "src/lib.rs",
+      "score": 0.4394549,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "a1d0d3c015920da0e6a2901c852975d9da1dc0c9011e13739b959865fd80e9b9",
+      "file_path": "src/lib.rs",
+      "score": 0.43406564,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "c830564813b76852320f8c79f8b9366babc9dd9ac1b69272f5d11b7b78a339d5",
+      "file_path": "src/lib.rs",
+      "score": 0.41029513,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "5d42df6fcfa9a88957b6626f2b4fb7b2e1abc82d3c4eb6a06288243afc4d6079",
+      "file_path": "src/lib.rs",
+      "score": 0.4051906,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "db307a051f0f12e6b55d8bdbd03c1afe18b68180b419cec770ab61d4095b6689",
+      "file_path": "src/lib.rs",
+      "score": 0.40486485,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "6859a29f065277c1606a0603ceeeb2b114945a5dac38028286127cb2891418f8",
+      "file_path": "src/lib.rs",
+      "score": 0.39767778,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "5a29017282ee42fb48ff0a11310b952200aa839517e89015fc3a334c0bf8feee",
+      "file_path": "src/lib.rs",
+      "score": 0.39548367,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "3fc742fec60aa636f30896a1e6b605c213c32f2400fe62bfa57528e8f00a2b23",
+      "file_path": "src/lib.rs",
+      "score": 0.31177533,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "efd8df0fec74f5f1f94732b36ed6b0058352d2f6747ecb97a4d3bfa4e3ce6c3b",
+      "file_path": "src/lib.rs",
+      "score": 0.3097533,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "49e43af4c4d81fea9e09e9b9959af7162ccf7d9774f022275048fd7eca5007f1",
+      "file_path": "src/lib.rs",
+      "score": 0.30895934,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "a75268879494de9acb730cd57de85152cf820678443de470fb695d368a316365",
+      "file_path": "src/lib.rs",
+      "score": 0.30856484,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "c70de60f3a5b1a57dc3929b7af105c05ecf59b86c49d1fd6c0c4ac3bf1678117",
+      "file_path": "src/lib.rs",
+      "score": 0.30773258,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "70c139ef25d9cb08f1108389dda7e491e001e320492f700c28c3c91dbbc2b44c",
+      "file_path": "src/lib.rs",
+      "score": 0.30632305,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "04d4b2ed645e10df70c49244da824f5229da3ba4f43f458b11e3203c87434e40",
+      "file_path": "src/lib.rs",
+      "score": 0.30525836,
+      "reason": "per-file diversity limit"
+    },
+    {
+      "chunk_id": "343332059330979fb7d18c68d880bcc29bf7bc47e085175774ae7ed7f6d19023",
+      "file_path": "src/lib.rs",
+      "score": 0.30477238,
+      "reason": "per-file diversity limit"
+    }
+  ],
+  "total_tokens_used": 252,
+  "token_budget": 4000,
+  "candidates_considered": 20,
+  "candidates_included": 3
+}

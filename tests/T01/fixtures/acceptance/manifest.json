@@ -1,0 +1,180 @@
+{
+  "sample_version": 1,
+  "roots": [
+    "notes",
+    "project/src"
+  ],
+  "records": [
+    {
+      "path": "notes/08_35_transcript.json",
+      "copied_from": "/example/operator/04_memory/runs/lorengine/2026-10-01_standalone_campaign/inputs/08_35_transcript.json",
+      "sha256": "0a207bf16bb5645f4113e2ff43871cc6775a61f3dd12d2e05227a7434f787f75",
+      "bytes": 7021,
+      "standing": "derived copy with retained original locators",
+      "original_blake3": null,
+      "original_path": "/example/operator/.local/share/voxtype/meetings/2026-10-01-2026-10-01-08_35/transcript.json",
+      "locators": [
+        {
+          "chunk_id": 0,
+          "start_ms": 0,
+          "end_ms": 30000
+        },
+        {
+          "chunk_id": 2,
+          "start_ms": 30000,
+          "end_ms": 60000
+        },
+        {
+          "chunk_id": 4,
+          "start_ms": 60000,
+          "end_ms": 90000
+        },
+        {
+          "chunk_id": 6,
+          "start_ms": 90000,
+          "end_ms": 120000
+        },
+        {
+          "chunk_id": 8,
+          "start_ms": 120000,
+          "end_ms": 150000
+        },
+        {
+          "chunk_id": 10,
+          "start_ms": 150000,
+          "end_ms": 180000
+        },
+        {
+          "chunk_id": 12,
+          "start_ms": 180000,
+          "end_ms": 210000
+        },
+        {
+          "chunk_id": 14,
+          "start_ms": 210000,
+          "end_ms": 240000
+        },
+        {
+          "chunk_id": 16,
+          "start_ms": 240000,
+          "end_ms": 270000
+        },
+        {
+          "chunk_id": 18,
+          "start_ms": 270000,
+          "end_ms": 300000
+        },
+        {
+          "chunk_id": 20,
+          "start_ms": 300000,
+          "end_ms": 330000
+        },
+        {
+          "chunk_id": 22,
+          "start_ms": 330000,
+          "end_ms": 360000
+        },
+        {
+          "chunk_id": 24,
+          "start_ms": 360000,
+          "end_ms": 361343
+        }
+      ]
+    },
+    {
+      "path": "notes/current_operator_turns.json",
+      "copied_from": "/example/operator/04_memory/runs/lorengine/2026-10-01_standalone_campaign/inputs/current_operator_turns.json",
+      "sha256": "f8716aed9aad43ca675966a6995e0878e0ab7981c62bd4884fcb7fc1e383a430",
+      "bytes": 2814,
+      "standing": "derived copy with retained original locators",
+      "original_blake3": null,
+      "locators": [
+        {
+          "source": "/example/operator/.codex/sessions/2026/10/01/rollout-2026-10-01T08-33-57-76e4b456-1839-561b-913d-21f55a50cc7a.jsonl",
+          "line": 539
+        },
+        {
+          "source": "/example/operator/.codex/sessions/2026/10/01/rollout-2026-10-01T10-02-18-ac6f2261-1f31-5dca-b8e3-5715a7b8f243.jsonl",
+          "line": 230
+        },
+        {
+          "source": "/example/operator/.codex/sessions/2026/10/01/rollout-2026-10-01T10-02-18-ac6f2261-1f31-5dca-b8e3-5715a7b8f243.jsonl",
+          "line": 321
+        }
+      ]
+    },
+    {
+      "path": "project/src/types.rs",
+      "copied_from": "/example/operator/04_memory/runs/lorengine/2026-10-01_standalone_campaign/baseline/src/types.rs",
+      "sha256": "b1f0d702b7f7b8981270398efacdd6452b9d9e50bf55886f93c17b7b8e7937f4",
+      "bytes": 7063,
+      "standing": "baseline source copy",
+      "locators": {
+        "line_start": 1,
+        "line_end": 255
+      }
+    },
+    {
+      "path": "project/src/config.rs",
+      "copied_from": "/example/operator/04_memory/runs/lorengine/2026-10-01_standalone_campaign/baseline/src/config.rs",
+      "sha256": "1a5178e9b15be29c6c8815cb65720e82d9809cf1fb6ef08e9881584687c6123d",
+      "bytes": 12851,
+      "standing": "baseline source copy",
+      "locators": {
+        "line_start": 1,
+        "line_end": 428
+      }
+    },
+    {
+      "path": "project/src/protocol.rs",
+      "copied_from": "/example/operator/04_memory/runs/lorengine/2026-10-01_standalone_campaign/baseline/src/protocol.rs",
+      "sha256": "7b5e471908d205f830748af57064f8fe71e10661002257ba2b29b42137f96661",
+      "bytes": 5412,
+      "standing": "baseline source copy",
+      "locators": {
+        "line_start": 1,
+        "line_end": 184
+      }
+    }
+  ],
+  "original_bytes_verified": false,
+  "limits": {
+    "max_files": 5,
+    "max_bytes": 35161
+  },
+  "questions": {
+    "development": [
+      {
+        "query": "What product and delivery form did the operator select for Lorengine?",
+        "required_source": "notes/08_35_transcript.json",
+        "locator": {
+          "chunk_id": 12,
+          "start_ms": 180000,
+          "end_ms": 210000
+        }
+      },
+      {
+        "query": "Where is RequestType defined?",
+        "required_source": "project/src/protocol.rs",
+        "symbol": "RequestType"
+      }
+    ],
+    "held_out": [
+      {
+        "query": "What supersedes the historical host-only direction?",
+        "required_source": "notes/08_35_transcript.json",
+        "locator": {
+          "chunk_id": 0,
+          "start_ms": 0,
+          "end_ms": 30000
+        }
+      },
+      {
+        "query": "Which model and reasoning level did the operator select?",
+        "required_source": "notes/current_operator_turns.json",
+        "record_index": 2,
+        "original_line": 321
+      }
+    ]
+  }
+}

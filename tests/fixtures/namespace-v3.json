@@ -1,0 +1,4152 @@
+{
+  "schema": "ovrin.namespace_build/v3",
+  "namespace_root": {
+    "kind": "manifest_parent",
+    "display": "./"
+  },
+  "roots": [
+    {
+      "role": "constitution",
+      "dir": "00_constitution",
+      "class": "kernel",
+      "side": "working",
+      "purpose": "Identity, canon, chronicles, dominion and incorporation"
+    },
+    {
+      "role": "governance",
+      "dir": "01_governance",
+      "class": "kernel",
+      "side": "working",
+      "purpose": "Laws, protocols, registries, skills and governance records"
+    },
+    {
+      "role": "ovrin",
+      "dir": "02_ovrin",
+      "class": "mixed",
+      "side": "working",
+      "purpose": "Governed execution and institutional tools"
+    },
+    {
+      "role": "citium",
+      "dir": "03_citium",
+      "class": "mixed",
+      "side": "working",
+      "purpose": "Exploration, research and methodology"
+    },
+    {
+      "role": "zavent",
+      "dir": "04_zavent",
+      "class": "mixed",
+      "side": "working",
+      "purpose": "External delivery and products"
+    },
+    {
+      "role": "surface",
+      "dir": "05_surface",
+      "class": "mixed",
+      "side": "working",
+      "purpose": "Identity, design, writing, commerce, outreach and delivery"
+    },
+    {
+      "role": "memory",
+      "dir": "06_memory",
+      "class": "record",
+      "side": "working",
+      "purpose": "Runs, tracker, voice, notes, chat, research, strategy and notebooks"
+    },
+    {
+      "role": "stratum",
+      "dir": "80_stratum",
+      "class": "heavy",
+      "side": "working",
+      "purpose": "Shared substrate, models, libraries and assets"
+    },
+    {
+      "role": "archive",
+      "dir": "90_archive",
+      "class": "archive",
+      "side": "working",
+      "purpose": "Retired material, backups and rollback holds"
+    },
+    {
+      "role": "docs",
+      "dir": "docs",
+      "class": "kernel",
+      "side": "working",
+      "purpose": "Documentation, specifications, plans, ideas and intake"
+    }
+  ],
+  "index": {
+    "path_base": "role_root",
+    "matching": "Slash-separated, case-sensitive role-relative globs: * and ? stay within a component; ** spans zero or more components. Rules match the path itself; a container covers descendants only with /**. except_paths removes a match. Among matching rules never wins, then list_only, then embed; unmatched paths are never. The exact tracker_rows adapter is excepted only from binary and tracker-list rules, never from safety exclusions. Directories are routing containers, never embedded; never directories are not descended. Symlinks are never followed.",
+    "manifest": {
+      "class": "namespace_manifest",
+      "paths": [
+        "ovrin.build.json"
+      ],
+      "action": "embed",
+      "side": "working",
+      "reason": "The manifest is the stack’s map; this path is relative to namespace_root"
+    },
+    "roles": {
+      "constitution": [
+        {
+          "class": "constitution",
+          "paths": [
+            "**"
+          ],
+          "action": "embed",
+          "side": "working",
+          "reason": "The complete constitution belongs to the kernel"
+        }
+      ],
+      "governance": [
+        {
+          "class": "governance_and_skills",
+          "paths": [
+            "**"
+          ],
+          "action": "embed",
+          "side": "working",
+          "reason": "Governance and current skills belong to the kernel"
+        },
+        {
+          "class": "census_regenerable",
+          "paths": [
+            "operator_register/tools/__pycache__",
+            "operator_register/tools/__pycache__/**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_regenerable",
+          "paths": [
+            "skills/ian-lights/assets/plugin/__pycache__",
+            "skills/ian-lights/assets/plugin/__pycache__/**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "skills/ian-lights/assets/plugin/vendor",
+            "skills/ian-lights/assets/plugin/vendor/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_regenerable",
+          "paths": [
+            "skills/project-backup/scripts/__pycache__",
+            "skills/project-backup/scripts/__pycache__/**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_regenerable",
+          "paths": [
+            "skills/swarm-campaign/archive/2026-09-29-codex/scripts/__pycache__",
+            "skills/swarm-campaign/archive/2026-09-29-codex/scripts/__pycache__/**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_regenerable",
+          "paths": [
+            "skills/swarm-campaign/archive/2026-10-09-sheet-spine/scripts/__pycache__.moved",
+            "skills/swarm-campaign/archive/2026-10-09-sheet-spine/scripts/__pycache__.moved/**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_regenerable",
+          "paths": [
+            "skills/swarm-campaign/scripts/__pycache__",
+            "skills/swarm-campaign/scripts/__pycache__/**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_regenerable",
+          "paths": [
+            "skills/system-tracker/scripts/__pycache__",
+            "skills/system-tracker/scripts/__pycache__/**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_regenerable",
+          "paths": [
+            "skills/voice-note-ledger/scripts/__pycache__",
+            "skills/voice-note-ledger/scripts/__pycache__/**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_regenerable",
+          "paths": [
+            "skills/voice-note-ledger/tests/__pycache__",
+            "skills/voice-note-ledger/tests/__pycache__/**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        }
+      ],
+      "ovrin": [
+        {
+          "class": "current_source_and_documents",
+          "paths": [
+            "**"
+          ],
+          "action": "embed",
+          "side": "working",
+          "reason": "Each admitted project’s current source and documents belong to the kernel"
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "soliton/.git",
+            "soliton/.git/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "soliton/SHA256SUMS",
+            "soliton/SHA256SUMS/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project build/source/data file. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "soliton/SOURCE_MANIFEST",
+            "soliton/SOURCE_MANIFEST/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project build/source/data file. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "soliton/archive",
+            "soliton/archive/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "soliton/assets",
+            "soliton/assets/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "soliton/bin",
+            "soliton/bin/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "soliton/docs/baseline-provenance/PRE_MOBILE_SHA256SUMS",
+            "soliton/docs/baseline-provenance/PRE_MOBILE_SHA256SUMS/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "soliton/vendor",
+            "soliton/vendor/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "zeno/.agent",
+            "zeno/.agent/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_regenerable",
+          "paths": [
+            "zeno/build",
+            "zeno/build/**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "zeno/profile-stage",
+            "zeno/profile-stage/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        }
+      ],
+      "citium": [
+        {
+          "class": "current_source_and_documents",
+          "paths": [
+            "**"
+          ],
+          "action": "embed",
+          "side": "working",
+          "reason": "Each admitted project’s current source and documents belong to the kernel"
+        },
+        {
+          "class": "research_reports",
+          "paths": [
+            "research/**/reports/**",
+            "research/**/reviews/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "Research report names locate evidence without embedding report bulk"
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "README.md.before-2026-10-10-vasm",
+            "README.md.before-2026-10-10-vasm/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; pre-change division front door. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "enzo/.agent",
+            "enzo/.agent/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "enzo/benchmarks",
+            "enzo/benchmarks/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "fixtures",
+            "fixtures/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; empty fixture folder (top-level listing). This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "gxst/intake",
+            "gxst/intake/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "gxst/profile",
+            "gxst/profile/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "gxst/theme",
+            "gxst/theme/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "gxst/use_case_emergent.md",
+            "gxst/use_case_emergent.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "gxst/validation",
+            "gxst/validation/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "phod/.tool-versions",
+            "phod/.tool-versions/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project build/source/data file. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "phod/corpus",
+            "phod/corpus/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_regenerable",
+          "paths": [
+            "phod/derived",
+            "phod/derived/**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_regenerable",
+          "paths": [
+            "phod/generated",
+            "phod/generated/**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "phod/phod_corpus.db",
+            "phod/phod_corpus.db/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project build/source/data file. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "phod/training",
+            "phod/training/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "qream/.cargo",
+            "qream/.cargo/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "qream/.git",
+            "qream/.git/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "qream/.run",
+            "qream/.run/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "qream/bin",
+            "qream/bin/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "qream/captures",
+            "qream/captures/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "qream/dev",
+            "qream/dev/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "qream/evidence",
+            "qream/evidence/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "qream/repair",
+            "qream/repair/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "qream/scratch",
+            "qream/scratch/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "qream_legacy",
+            "qream_legacy/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; legacy source tree. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "qream_next/.cargo",
+            "qream_next/.cargo/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "qream_next/.git",
+            "qream_next/.git/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "qream_next/sessions",
+            "qream_next/sessions/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "qroc/.git",
+            "qroc/.git/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "qroc/bin",
+            "qroc/bin/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "qroc/evidence",
+            "qroc/evidence/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "qroc/runtime",
+            "qroc/runtime/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/agi/paper/citium_agi_companion_preprint.pdf",
+            "research/agi/paper/citium_agi_companion_preprint.pdf/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/agi/paper/latex/references.bib",
+            "research/agi/paper/latex/references.bib/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/compression_intelligence/book_distillations/book_altshuller_innovation_algorithm.md",
+            "research/compression_intelligence/book_distillations/book_altshuller_innovation_algorithm.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/compression_intelligence/foundations/sources/Anderson_More_Is_Different_1972.pdf",
+            "research/compression_intelligence/foundations/sources/Anderson_More_Is_Different_1972.pdf/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/compression_intelligence/foundations/sources/Bak_Tang_Wiesenfeld_Self_Organized_Criticality_1987.pdf",
+            "research/compression_intelligence/foundations/sources/Bak_Tang_Wiesenfeld_Self_Organized_Criticality_1987.pdf/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/compression_intelligence/foundations/sources/Shannon_A_Mathematical_Theory_of_Communication_1948.pdf",
+            "research/compression_intelligence/foundations/sources/Shannon_A_Mathematical_Theory_of_Communication_1948.pdf/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/compression_intelligence/foundations/sources/Simon_Architecture_Of_Complexity_1962.pdf",
+            "research/compression_intelligence/foundations/sources/Simon_Architecture_Of_Complexity_1962.pdf/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/compression_intelligence/foundations/sources/Wolpert_Macready_No_Free_Lunch_Theorems_for_Optimization_1997.pdf",
+            "research/compression_intelligence/foundations/sources/Wolpert_Macready_No_Free_Lunch_Theorems_for_Optimization_1997.pdf/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/compression_intelligence/paper/assets",
+            "research/compression_intelligence/paper/assets/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/compression_intelligence/paper/citium_verification_preprint.pdf",
+            "research/compression_intelligence/paper/citium_verification_preprint.pdf/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/compression_intelligence/paper/references.bib",
+            "research/compression_intelligence/paper/references.bib/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/compression_intelligence/paper/review/Citation Audit and Links.docx",
+            "research/compression_intelligence/paper/review/Citation Audit and Links.docx/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "research/compression_intelligence/paper/review/local_similarity_check.py",
+            "research/compression_intelligence/paper/review/local_similarity_check.py/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "vasm/dlss",
+            "vasm/dlss/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "vasm/loadout",
+            "vasm/loadout/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        }
+      ],
+      "zavent": [
+        {
+          "class": "current_source_and_documents",
+          "paths": [
+            "**"
+          ],
+          "action": "embed",
+          "side": "working",
+          "reason": "Each admitted project’s current source and documents belong to the kernel"
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "lorengine/.cargo",
+            "lorengine/.cargo/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "lorengine/.git",
+            "lorengine/.git/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "lorengine/bin",
+            "lorengine/bin/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "lorengine/docs/hooks-preview/environment.sh",
+            "lorengine/docs/hooks-preview/environment.sh/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "lorengine/handoff",
+            "lorengine/handoff/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "lorengine/lorengine.toml.example",
+            "lorengine/lorengine.toml.example/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project build/source/data file. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "lorengine/release",
+            "lorengine/release/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "lorengine/vendor",
+            "lorengine/vendor/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "zerde/.git",
+            "zerde/.git/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "zerde/custody",
+            "zerde/custody/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "zerde/install",
+            "zerde/install/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "zerde/preserved",
+            "zerde/preserved/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "zerde/record",
+            "zerde/record/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "zerde/release",
+            "zerde/release/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "zetl/.tool-versions",
+            "zetl/.tool-versions/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project build/source/data file. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "zpectre/data",
+            "zpectre/data/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "zpectre/models",
+            "zpectre/models/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "zpectre/native",
+            "zpectre/native/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "zpectre/proof",
+            "zpectre/proof/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "zpectre/runtime",
+            "zpectre/runtime/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; project payload; source tree not entered. This boundary and its descendants are not living kernel text."
+        }
+      ],
+      "surface": [
+        {
+          "class": "surface_documents",
+          "paths": [
+            "**/*.md",
+            "**/*.txt",
+            "**/*.toml",
+            "**/*.json",
+            "**/*.yaml",
+            "**/*.yml"
+          ],
+          "action": "embed",
+          "side": "working",
+          "reason": "Authored surface documents belong to the kernel"
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/calcom/calcom.env.example",
+            "delivery/calcom/calcom.env.example/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/cloudflared/cloudflared.service",
+            "delivery/cloudflared/cloudflared.service/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/intake/.env.example",
+            "delivery/intake/.env.example/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/intake/relay.py",
+            "delivery/intake/relay.py/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/intake/test_relay.py",
+            "delivery/intake/test_relay.py/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/intake/worker/migrations/0001_submissions.sql",
+            "delivery/intake/worker/migrations/0001_submissions.sql/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/intake/worker/migrations/0002_cal_bookings.sql",
+            "delivery/intake/worker/migrations/0002_cal_bookings.sql/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/intake/worker/src",
+            "delivery/intake/worker/src/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/intake/worker/test/cal_webhook.test.js",
+            "delivery/intake/worker/test/cal_webhook.test.js/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/intake/worker/test/envelope.test.js",
+            "delivery/intake/worker/test/envelope.test.js/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/intake/worker/test/handler.test.js",
+            "delivery/intake/worker/test/handler.test.js/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/scripts/install_calcom.sh",
+            "delivery/scripts/install_calcom.sh/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/scripts/install_chatwoot.sh",
+            "delivery/scripts/install_chatwoot.sh/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/scripts/prelaunch_site_sweep.sh",
+            "delivery/scripts/prelaunch_site_sweep.sh/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "delivery/scripts/public_private_grep_gate.sh",
+            "delivery/scripts/public_private_grep_gate.sh/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/citium.ovrinlabs.ca/brand/fonts/Aquire-BW0ox.otf",
+            "properties/citium.ovrinlabs.ca/brand/fonts/Aquire-BW0ox.otf/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/citium.ovrinlabs.ca/brand/fonts/AquireBold-8Ma60.otf",
+            "properties/citium.ovrinlabs.ca/brand/fonts/AquireBold-8Ma60.otf/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/citium.ovrinlabs.ca/brand/fonts/AquireLight-YzE0o.otf",
+            "properties/citium.ovrinlabs.ca/brand/fonts/AquireLight-YzE0o.otf/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/citium.ovrinlabs.ca/brand/letterhead.html",
+            "properties/citium.ovrinlabs.ca/brand/letterhead.html/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/citium.ovrinlabs.ca/brand/project_logos/enzo.png",
+            "properties/citium.ovrinlabs.ca/brand/project_logos/enzo.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/citium.ovrinlabs.ca/brand/project_logos/phod.png",
+            "properties/citium.ovrinlabs.ca/brand/project_logos/phod.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/citium.ovrinlabs.ca/brand/project_logos/qream.png",
+            "properties/citium.ovrinlabs.ca/brand/project_logos/qream.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/citium.ovrinlabs.ca/brand/project_logos/qroc.png",
+            "properties/citium.ovrinlabs.ca/brand/project_logos/qroc.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/citium.ovrinlabs.ca/site",
+            "properties/citium.ovrinlabs.ca/site/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/citium.ovrinlabs.ca/spec/site_design.pen",
+            "properties/citium.ovrinlabs.ca/spec/site_design.pen/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/hymdlr.com/site",
+            "properties/hymdlr.com/site/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/hymdlr.com/spec/site_design.pen",
+            "properties/hymdlr.com/spec/site_design.pen/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/lorengine.dev/site",
+            "properties/lorengine.dev/site/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/lorengine.dev/spec/site_design.pen",
+            "properties/lorengine.dev/spec/site_design.pen/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/ovrinlabs.ca/brand/letterhead.html",
+            "properties/ovrinlabs.ca/brand/letterhead.html/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/ovrinlabs.ca/site",
+            "properties/ovrinlabs.ca/site/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/ovrinlabs.ca/spec/design_system.pen",
+            "properties/ovrinlabs.ca/spec/design_system.pen/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/ovrinlabs.ca/spec/homepage.pen",
+            "properties/ovrinlabs.ca/spec/homepage.pen/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/zaventdata.com/brand/lens_asset.png",
+            "properties/zaventdata.com/brand/lens_asset.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/zaventdata.com/brand/letterhead.html",
+            "properties/zaventdata.com/brand/letterhead.html/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/zaventdata.com/site",
+            "properties/zaventdata.com/site/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "properties/zaventdata.com/spec/site_design.pen",
+            "properties/zaventdata.com/spec/site_design.pen/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        }
+      ],
+      "memory": [
+        {
+          "class": "front_door",
+          "paths": [
+            "README.md"
+          ],
+          "action": "embed",
+          "side": "working",
+          "reason": "The root’s front door explains the records"
+        },
+        {
+          "class": "campaign_kernel",
+          "paths": [
+            "runs/**/OUTCOME.md",
+            "runs/**/ROADMAP.md",
+            "runs/**/STATUS*",
+            "runs/**/STATE_OF_PLAY.md",
+            "runs/**/CLOSE.json",
+            "runs/**/FINAL_ACCEPTANCE_PACKET.md"
+          ],
+          "action": "embed",
+          "side": "working",
+          "reason": "Campaign outcome, roadmap, status and close remain discoverable"
+        },
+        {
+          "class": "campaign_reports_reviews_work_scratch",
+          "paths": [
+            "runs/**/reports/**",
+            "runs/**/reviews/**",
+            "runs/**/work/**",
+            "runs/**/scratch/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "Names locate evidence without embedding campaign bulk"
+        },
+        {
+          "class": "research_reports",
+          "paths": [
+            "research/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "Research reports are listed rather than embedded"
+        },
+        {
+          "class": "operator_typed_turns",
+          "paths": [
+            "chat/**"
+          ],
+          "action": "embed",
+          "side": "private",
+          "reason": "His typed turns are first-class memory; only operator turns, never assistant text"
+        },
+        {
+          "class": "corrected_voice_transcripts",
+          "paths": [
+            "voice/**/transcript*"
+          ],
+          "action": "embed",
+          "side": "private",
+          "reason": "His spoken words remain private; available only to his own sessions"
+        },
+        {
+          "class": "voice_ledgers",
+          "paths": [
+            "voice/**/LEDGER*",
+            "voice/**/ledger*",
+            "runs/voice/**/LEDGER*",
+            "runs/voice/**/ledger*"
+          ],
+          "action": "embed",
+          "side": "private",
+          "reason": "Campaign agents receive source-linked ledgers rather than raw transcripts"
+        },
+        {
+          "class": "tracker_rows",
+          "paths": [
+            "tracker/live/store/tracker.sqlite"
+          ],
+          "action": "embed",
+          "side": "private",
+          "reason": "Only requirement rows decoded through the tracker rows adapter, never raw SQLite bytes, exports, reviews or backups. Metadata census counts one adapter source; row/chunk counts belong to the adapter.",
+          "adapter": "tracker_rows"
+        },
+        {
+          "class": "tracker_other_paths",
+          "paths": [
+            "tracker",
+            "tracker/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "All tracker review copies, exports, backups and other paths are listed only; only the exact private store rows adapter is excepted.",
+          "except_paths": [
+            "tracker/live/store/tracker.sqlite"
+          ]
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            ".trackerignore"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; memory history remains as written and arrives at migration. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "chat"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; memory history remains as written and arrives at migration. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "context"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; memory history remains as written and arrives at migration. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "notebooks"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; memory history remains as written and arrives at migration. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "notes"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; memory history remains as written and arrives at migration. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "research"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; memory history remains as written and arrives at migration. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "runs"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; memory history remains as written and arrives at migration. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "strategy"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; memory history remains as written and arrives at migration. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "tracker"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; memory history remains as written and arrives at migration. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "triage"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; memory history remains as written and arrives at migration. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "voice"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; memory history remains as written and arrives at migration. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "campaign_record_payloads",
+          "paths": [
+            "runs/**/artifacts/**",
+            "runs/**/evidence/**",
+            "runs/**/inputs/**",
+            "runs/**/outputs/**",
+            "runs/**/candidate/**",
+            "runs/**/candidates/**",
+            "runs/**/worktrees/**",
+            "runs/**/snapshots/**",
+            "runs/**/captures/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "Campaign payload, evidence, source worktrees and snapshots are records; only campaign outcome, roadmap, status and close files outside these payload containers are kernel."
+        }
+      ],
+      "stratum": [
+        {
+          "class": "substrate_contracts",
+          "paths": [
+            "**/README*",
+            "**/*manifest*"
+          ],
+          "action": "embed",
+          "side": "working",
+          "reason": "Only READMEs and manifests describe substrate in the kernel"
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            ".trackerignore"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; infrastructure payload; first-level boundary prohibits entry. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "06_assets"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; infrastructure payload; first-level boundary prohibits entry. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "ComfyUI"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; infrastructure payload; first-level boundary prohibits entry. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "cortex"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; infrastructure payload; first-level boundary prohibits entry. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "libs"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; infrastructure payload; first-level boundary prohibits entry. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "models"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; infrastructure payload; first-level boundary prohibits entry. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "reverse_enginering"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; infrastructure payload; first-level boundary prohibits entry. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "run_comfyui.sh"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; infrastructure payload; first-level boundary prohibits entry. The container itself is listed; only separately declared kernel children may embed."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "tools"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; infrastructure payload; first-level boundary prohibits entry. The container itself is listed; only separately declared kernel children may embed."
+        }
+      ],
+      "archive": [
+        {
+          "class": "archive",
+          "paths": [
+            "**"
+          ],
+          "action": "never",
+          "side": "working",
+          "reason": "Preserved history is outside the kernel"
+        }
+      ],
+      "docs": [
+        {
+          "class": "living_documentation",
+          "paths": [
+            "**/*.adoc",
+            "**/*.md",
+            "**/*.org",
+            "**/*.rst",
+            "**/*.txt"
+          ],
+          "action": "embed",
+          "side": "working",
+          "reason": "Only living documentary text is embedded. Census heavy and record boundaries below are list-only or never; tooling, binaries and generated material are never."
+        },
+        {
+          "class": "reports",
+          "paths": [
+            "**/reports/**",
+            "**/reviews/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "Report names locate evidence without embedding its bulk"
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "BRIDGING_REPORT_2026-10.md",
+            "BRIDGING_REPORT_2026-10.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; dated report. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "BRIDGING_REPORT_DIRECTIVE.md",
+            "BRIDGING_REPORT_DIRECTIVE.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; dated report. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "ORCHESTRATION_REVIEW_2026-10.md",
+            "ORCHESTRATION_REVIEW_2026-10.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; dated report. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/enzo/inbox/INB-002_emg_pemf_integration_architecture.md",
+            "citium/enzo/inbox/INB-002_emg_pemf_integration_architecture.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/gxst/definition/use_cases/emergent.md",
+            "citium/gxst/definition/use_cases/emergent.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-01_first_launch_empty.png",
+            "citium/qroc/docs/active/ui_verification/APP-01_first_launch_empty.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-02_dashboard_with_projects.png",
+            "citium/qroc/docs/active/ui_verification/APP-02_dashboard_with_projects.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-03_dashboard_tab.png",
+            "citium/qroc/docs/active/ui_verification/APP-03_dashboard_tab.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-03_project_view.png",
+            "citium/qroc/docs/active/ui_verification/APP-03_project_view.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-03_project_view_business.png",
+            "citium/qroc/docs/active/ui_verification/APP-03_project_view_business.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-03_project_view_kb.png",
+            "citium/qroc/docs/active/ui_verification/APP-03_project_view_kb.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-03_project_view_legal.png",
+            "citium/qroc/docs/active/ui_verification/APP-03_project_view_legal.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-03_project_view_presence.png",
+            "citium/qroc/docs/active/ui_verification/APP-03_project_view_presence.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-03_project_view_product.png",
+            "citium/qroc/docs/active/ui_verification/APP-03_project_view_product.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-03_six_tab_header.png",
+            "citium/qroc/docs/active/ui_verification/APP-03_six_tab_header.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-04_settings_page.png",
+            "citium/qroc/docs/active/ui_verification/APP-04_settings_page.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-05_skills_page.png",
+            "citium/qroc/docs/active/ui_verification/APP-05_skills_page.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-05_skills_scan_button.png",
+            "citium/qroc/docs/active/ui_verification/APP-05_skills_scan_button.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-06_batch_page.png",
+            "citium/qroc/docs/active/ui_verification/APP-06_batch_page.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-07_analysis_page.png",
+            "citium/qroc/docs/active/ui_verification/APP-07_analysis_page.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/APP-08_knowledge_base.png",
+            "citium/qroc/docs/active/ui_verification/APP-08_knowledge_base.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/CA-03_delete_confirmation.png",
+            "citium/qroc/docs/active/ui_verification/CA-03_delete_confirmation.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/MOD-01_after_creation.png",
+            "citium/qroc/docs/active/ui_verification/MOD-01_after_creation.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/MOD-01_new_project_modal.png",
+            "citium/qroc/docs/active/ui_verification/MOD-01_new_project_modal.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/MOD-03_model_selection.png",
+            "citium/qroc/docs/active/ui_verification/MOD-03_model_selection.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/SET-01_provider_config.png",
+            "citium/qroc/docs/active/ui_verification/SET-01_provider_config.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/SET-02_local_models.png",
+            "citium/qroc/docs/active/ui_verification/SET-02_local_models.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/SET-04_theme_cycle.png",
+            "citium/qroc/docs/active/ui_verification/SET-04_theme_cycle.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/SET-04_theme_selection.png",
+            "citium/qroc/docs/active/ui_verification/SET-04_theme_selection.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/sidebar_collapsed.png",
+            "citium/qroc/docs/active/ui_verification/sidebar_collapsed.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/sidebar_expanded.png",
+            "citium/qroc/docs/active/ui_verification/sidebar_expanded.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/sidebar_full_nav.png",
+            "citium/qroc/docs/active/ui_verification/sidebar_full_nav.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/theme_toast_attempt3.png",
+            "citium/qroc/docs/active/ui_verification/theme_toast_attempt3.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "citium/qroc/docs/active/ui_verification/theme_toast_notification.png",
+            "citium/qroc/docs/active/ui_verification/theme_toast_notification.png/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "e7cbbc20-3936-45d7-167e-224911748899.wav",
+            "e7cbbc20-3936-45d7-167e-224911748899.wav/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "music_lyrics/drop_of_the_pen.md",
+            "music_lyrics/drop_of_the_pen.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "outreach_2026-10/CONVERSATION_NOTES.md",
+            "outreach_2026-10/CONVERSATION_NOTES.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; report or conversation record. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "ovrin/soliton/assets",
+            "ovrin/soliton/assets/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/compressed_root_composition_proposal.md",
+            "plans/compressed_root_composition_proposal.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/.gitignore",
+            "plans/rust_rewrite/.gitignore/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/.tooling",
+            "plans/rust_rewrite/.tooling/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/DECISION_DOCKET.md",
+            "plans/rust_rewrite/DECISION_DOCKET.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/IMPLEMENTATION_QUEUE.yaml",
+            "plans/rust_rewrite/IMPLEMENTATION_QUEUE.yaml/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/README.md",
+            "plans/rust_rewrite/README.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/contracts/adapters/qream-lorengine.md",
+            "plans/rust_rewrite/contracts/adapters/qream-lorengine.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/contracts/adapters/qream-zeno.md",
+            "plans/rust_rewrite/contracts/adapters/qream-zeno.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/contracts/fixtures/zetl-hymdlr/metrics-projection.expected.json",
+            "plans/rust_rewrite/contracts/fixtures/zetl-hymdlr/metrics-projection.expected.json/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/contracts/schemas/v0/phod-check-decision.schema.json",
+            "plans/rust_rewrite/contracts/schemas/v0/phod-check-decision.schema.json/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/contracts/schemas/v0/phod-evidence.schema.json",
+            "plans/rust_rewrite/contracts/schemas/v0/phod-evidence.schema.json/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/contracts/schemas/v0/phod-ir.schema.json",
+            "plans/rust_rewrite/contracts/schemas/v0/phod-ir.schema.json/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/contracts/schemas/v0/routing-proposal.schema.json",
+            "plans/rust_rewrite/contracts/schemas/v0/routing-proposal.schema.json/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/contracts/schemas/v0/soliton-organ-registry.schema.json",
+            "plans/rust_rewrite/contracts/schemas/v0/soliton-organ-registry.schema.json/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/contracts/schemas/v0/transcription-attempt.schema.json",
+            "plans/rust_rewrite/contracts/schemas/v0/transcription-attempt.schema.json/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/contracts/schemas/v0/voice-capture.schema.json",
+            "plans/rust_rewrite/contracts/schemas/v0/voice-capture.schema.json/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/jeju-rs-behavioural-parity-tranche-1.zip",
+            "plans/rust_rewrite/jeju-rs-behavioural-parity-tranche-1.zip/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/lorengine-rust-rewrite.zip",
+            "plans/rust_rewrite/lorengine-rust-rewrite.zip/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/mindwalk-rust-port.zip",
+            "plans/rust_rewrite/mindwalk-rust-port.zip/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/qream-rust.zip",
+            "plans/rust_rewrite/qream-rust.zip/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/qroc-hardened-2.1.0.zip",
+            "plans/rust_rewrite/qroc-hardened-2.1.0.zip/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/scenarios/unified-surface-routing.json",
+            "plans/rust_rewrite/scenarios/unified-surface-routing.json/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/scripts/verify_rust_workbench.sh",
+            "plans/rust_rewrite/scripts/verify_rust_workbench.sh/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/scripts/verify_setup.py",
+            "plans/rust_rewrite/scripts/verify_setup.py/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/web_handoff/Handy-main.zip",
+            "plans/rust_rewrite/web_handoff/Handy-main.zip/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/web_handoff/soliton_phod_dossier_packet_2026-08-01.zip",
+            "plans/rust_rewrite/web_handoff/soliton_phod_dossier_packet_2026-08-01.zip/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-document payload. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/rust_rewrite/workbench",
+            "plans/rust_rewrite/workbench/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; opaque dependency or output. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_heavy",
+          "paths": [
+            "plans/soliton_big_note/zerde_ux_and_alignment.md",
+            "plans/soliton_big_note/zerde_ux_and_alignment.md/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; non-text content; retained as written at migration. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "qream_plan_2026-10",
+            "qream_plan_2026-10/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; dated operational exchanges or historical handoff body. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "recalibration_2026-10-05",
+            "recalibration_2026-10-05/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; dated operational exchanges or historical handoff body. This boundary and its descendants are not living kernel text."
+        },
+        {
+          "class": "census_record",
+          "paths": [
+            "vam",
+            "vam/**"
+          ],
+          "action": "list_only",
+          "side": "working",
+          "reason": "T01 census boundary: not traversed; dated operational exchanges or historical handoff body. This boundary and its descendants are not living kernel text."
+        }
+      ]
+    },
+    "exclusions": [
+      {
+        "class": "build_output",
+        "paths": [
+          "**/target/**",
+          "**/build/**",
+          "**/dist/**",
+          "**/node_modules/**"
+        ],
+        "action": "never",
+        "side": "working",
+        "reason": "Build output is regenerable"
+      },
+      {
+        "class": "vendored_code",
+        "paths": [
+          "**/vendor/**",
+          "**/vendored/**"
+        ],
+        "action": "never",
+        "side": "working",
+        "reason": "Vendored code is outside the kernel"
+      },
+      {
+        "class": "caches_logs",
+        "paths": [
+          "**/.cache/**",
+          "**/cache/**",
+          "**/logs/**",
+          "**/*.log"
+        ],
+        "action": "never",
+        "side": "working",
+        "reason": "Caches and logs are outside the kernel"
+      },
+      {
+        "class": "legacy_copies",
+        "paths": [
+          "**/archive/**",
+          "**/archives/**",
+          "**/legacy/**",
+          "**/qream_legacy/**"
+        ],
+        "action": "never",
+        "side": "working",
+        "reason": "Legacy copies and skill archives remain records, outside the kernel"
+      },
+      {
+        "class": "media_models_and_binary",
+        "paths": [
+          "**/*.mp3",
+          "**/*.wav",
+          "**/*.mp4",
+          "**/*.png",
+          "**/*.jpg",
+          "**/*.pdf",
+          "**/*.zip",
+          "**/*.gguf",
+          "**/*.safetensors",
+          "**/*.onnx",
+          "**/*.bin",
+          "**/*.sqlite",
+          "**/*.db"
+        ],
+        "action": "never",
+        "side": "working",
+        "reason": "Media, model weights and binary payloads are never embedded; record adapters extract admitted text",
+        "except_paths": [
+          "tracker/live/store/tracker.sqlite"
+        ],
+        "except_roles": [
+          "memory"
+        ]
+      },
+      {
+        "class": "fork_upstream_and_proof_clones",
+        "paths": [
+          "**/upstream",
+          "**/upstream/**"
+        ],
+        "action": "list_only",
+        "side": "working",
+        "reason": "His 5 October kernel classes: fork upstream trees and proof clones are listed only; local current source remains kernel. Census contains no additional explicitly third-party clone boundary."
+      },
+      {
+        "class": "hidden_tooling_and_history",
+        "paths": [
+          "**/.agent",
+          "**/.agent/**",
+          "**/.git",
+          "**/.git/**",
+          "**/.tooling",
+          "**/.tooling/**",
+          "**/__pycache__*",
+          "**/__pycache__*/**"
+        ],
+        "action": "never",
+        "side": "working",
+        "reason": "Hidden tooling, agent scratch, repository history and Python caches are regenerable, never kernel."
+      },
+      {
+        "class": "regenerable_and_models",
+        "paths": [
+          "**/derived",
+          "**/derived/**",
+          "**/generated",
+          "**/generated/**",
+          "**/models",
+          "**/models/**",
+          "**/weights",
+          "**/weights/**"
+        ],
+        "action": "never",
+        "side": "working",
+        "reason": "Model payload and generated output remain outside the kernel."
+      },
+      {
+        "class": "interpreter_environments",
+        "paths": [
+          "**/.venv",
+          "**/.venv/**",
+          "**/venv",
+          "**/venv/**",
+          "**/.tox",
+          "**/.tox/**"
+        ],
+        "action": "never",
+        "side": "working",
+        "reason": "Interpreter environments are regenerable tooling dependencies, never kernel."
+      }
+    ],
+    "content_gate": {
+      "binary": "never",
+      "media": "never",
+      "models_and_weights": "never",
+      "stratum_payloads": "never",
+      "private_side": "His own sessions may retrieve his typed turns and corrected voice transcripts; campaign agents receive typed turns, voice ledgers and rows, never raw voice transcripts. Extremely private material stays outside campaign records.",
+      "external_private_folder": "No source under ~/.local/share/ovrin-private is admitted; Lorengine’s own stores are storage, not source.",
+      "binary_adapter": {
+        "role": "memory",
+        "path": "tracker/live/store/tracker.sqlite",
+        "adapter": "tracker_rows",
+        "side": "private",
+        "raw_bytes": "never",
+        "output": "requirement_rows_only"
+      },
+      "census_source": "T01 design/census/heavy.tsv and classes.tsv; named payload boundaries are role-relative. Fork upstream trees are list-only; hidden tooling/history never; living documentation is extension-selected and census-heavy/record paths are excluded."
+    }
+  },
+  "projects": {
+    "distro_os": {
+      "root": "02_ovrin/distro_os",
+      "owner": "ovrin",
+      "boundary": "02_ovrin/distro_os",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/ovrin/distro_os"
+    },
+    "namespace": {
+      "root": "02_ovrin/namespace",
+      "owner": "ovrin",
+      "boundary": "02_ovrin/namespace",
+      "purpose": "Namespace structure and placement contracts",
+      "documentation": "docs/ovrin/namespace"
+    },
+    "soliton": {
+      "root": "02_ovrin/soliton",
+      "owner": "ovrin",
+      "boundary": "02_ovrin/soliton",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/ovrin/soliton"
+    },
+    "zeno": {
+      "root": "02_ovrin/zeno",
+      "owner": "ovrin",
+      "boundary": "02_ovrin/zeno",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/ovrin/zeno"
+    },
+    "enzo": {
+      "root": "03_citium/enzo",
+      "owner": "citium",
+      "boundary": "03_citium/enzo",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/citium/enzo"
+    },
+    "gxst": {
+      "root": "03_citium/gxst",
+      "owner": "citium",
+      "boundary": "03_citium/gxst",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/citium/gxst"
+    },
+    "methodology": {
+      "root": "03_citium/methodology",
+      "owner": "citium",
+      "boundary": "03_citium/methodology",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/citium/methodology"
+    },
+    "phod": {
+      "root": "03_citium/phod",
+      "owner": "citium",
+      "boundary": "03_citium/phod",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/citium/phod"
+    },
+    "qream": {
+      "root": "03_citium/qream",
+      "owner": "citium",
+      "boundary": "03_citium/qream",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/citium/qream"
+    },
+    "qream_next": {
+      "root": "03_citium/qream_next",
+      "owner": "citium",
+      "boundary": "03_citium/qream_next",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/citium/qream_next"
+    },
+    "qroc": {
+      "root": "03_citium/qroc",
+      "owner": "citium",
+      "boundary": "03_citium/qroc",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/citium/qroc"
+    },
+    "research": {
+      "root": "03_citium/research",
+      "owner": "citium",
+      "boundary": "03_citium/research",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/citium/research"
+    },
+    "vasm": {
+      "root": "03_citium/vasm",
+      "owner": "citium",
+      "boundary": "03_citium/vasm",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/citium/vasm",
+      "state": "paused"
+    },
+    "hymdlr": {
+      "root": "04_zavent/hymdlr",
+      "owner": "zavent",
+      "boundary": "04_zavent/hymdlr",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/zavent/hymdlr"
+    },
+    "lorengine": {
+      "root": "04_zavent/lorengine",
+      "owner": "zavent",
+      "boundary": "04_zavent/lorengine",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/zavent/lorengine"
+    },
+    "zavent_sheets": {
+      "root": "04_zavent/zavent_sheets",
+      "owner": "zavent",
+      "boundary": "04_zavent/zavent_sheets",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/zavent/zavent_sheets"
+    },
+    "zerde": {
+      "root": "04_zavent/zerde",
+      "owner": "zavent",
+      "boundary": "04_zavent/zerde",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/zavent/zerde"
+    },
+    "zetl": {
+      "root": "04_zavent/zetl",
+      "owner": "zavent",
+      "boundary": "04_zavent/zetl",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/zavent/zetl"
+    },
+    "zpectre": {
+      "root": "04_zavent/zpectre",
+      "owner": "zavent",
+      "boundary": "04_zavent/zpectre",
+      "purpose": "Existing project membership carried by spec/NAMESPACE.md section 2",
+      "documentation": "docs/zavent/zpectre"
+    }
+  },
+  "canonical_project_keys": [
+    "distro_os",
+    "enzo",
+    "gxst",
+    "hymdlr",
+    "lorengine",
+    "methodology",
+    "namespace",
+    "phod",
+    "qream",
+    "qream_next",
+    "qroc",
+    "research",
+    "soliton",
+    "vasm",
+    "zavent_sheets",
+    "zeno",
+    "zerde",
+    "zetl",
+    "zpectre"
+  ],
+  "identity_contract": {
+    "compatibility_aliases_enabled": false,
+    "new_project_admission": [
+      "owner",
+      "boundary",
+      "purpose",
+      "canonical_root"
+    ],
+    "unqualified_concepts": {
+      "role": "docs",
+      "path": "ideas"
+    }
+  },
+  "records": {
+    "rewrite": false,
+    "entries": [
+      {
+        "role": "memory",
+        "paths": [
+          "**"
+        ]
+      },
+      {
+        "role": "archive",
+        "paths": [
+          "**"
+        ]
+      },
+      {
+        "role": "governance",
+        "paths": [
+          "decisions/**",
+          "ledgers/**",
+          "contradictions/**",
+          "operator_register/**",
+          "**/constitution_guard/**",
+          "**/archive/**"
+        ]
+      },
+      {
+        "role": "host",
+        "paths": [
+          ".claude/projects/**",
+          ".codex/sessions/**",
+          "**/herdr/**/sessions/**",
+          "sessions/**"
+        ]
+      }
+    ],
+    "history_resolution": "move_ledger; no filesystem alias or projection"
+  },
+  "host": {
+    "root": "home",
+    "governed": false,
+    "disposition": "leave_in_place",
+    "entries": [
+      {
+        "entry": "${XDG_RUNTIME_DIR:-",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "--data",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "--help",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".XCompose",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".agents",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".android",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-02183.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-06789.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-06821.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-06836.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-06853.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-11352.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-12252.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-12284.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-14774.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-15071.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-15089.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-15262.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-18395.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-18405.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-19737.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-19814.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-19847.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-20002.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-20369.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-20381.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-20470.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-20522.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-20617.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-22307.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-22358.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-22473.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-23697.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-23761.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-23803.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-23817.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-23919.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-25623.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-25669.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-25777.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-27954.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-28019.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-28040.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-28082.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-28406.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-32344.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-34265.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-35629.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-35724.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-36675.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-36912.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-39694.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-39859.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-41357.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-44975.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-47326.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-47376.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-48235.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-48582.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-48638.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-48670.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-51169.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-51265.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-54475.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-54503.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-54585.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-54690.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-59717.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-59782.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-60622.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-60747.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-60748.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-60899.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-62823.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-62863.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-62880.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-62900.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-64984.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-64996.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-65098.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-66167.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-66224.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-66256.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-66540.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-66548.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-66593.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-66636.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-69452.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-69593.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-69715.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-70222.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-70393.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-70402.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-71013.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-71065.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-71072.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-71107.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-72883.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-72884.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-73021.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-74928.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-75025.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-75041.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-75286.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-81588.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-81901.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-81986.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-82009.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-83484.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-83572.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-85353.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-85376.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-85520.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-85922.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-85981.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-85999.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_history-86125.tmp",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_logout",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bash_profile",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".bashrc",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".cache",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".cargo",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".claude",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".claude.json",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".claude.json.bak-20261001-182546",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".claude.json.tmp.2157522.b1fe826d65e9",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".claude.json.tmp.3367170.bf6a36fd52db",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".claude.json.tmp.3929458.2ed7b8f43179",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".codex",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".config",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".corrupted_canon_preimages",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".cursor",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".dotnet",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".dsh",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".duckdb",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".gemini",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".hermes",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".lmstudio",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".lmstudio-home-pointer",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".local",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".lorengine",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".npm",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".nuget",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".nv",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".pi",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".pki",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".pulse-cookie",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".qroc",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".rustup",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".steam",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".steampath",
+        "kind": "link",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": ".steampid",
+        "kind": "link",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "2026-10-05 14-36-39.mp4",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "AGENTS.md",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "AGENTS.md.before-20261010-1657",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Antigravity-x64",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Antigravity.tar.gz",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Documents",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Downloads",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Games",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "IMG_20260910_201052.jpg",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Inner Pocket (Remastered)-main-exemplar Stems.zip",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Inner Pocket (Remastered)-main-exemplar.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Inner Pocket (Remastered)-main-exemplar.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Inner Pocket Stems.zip",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Inner Pocket.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Inner Pocket.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Music",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "No Condemnation (R).mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "No Condemnation (R).wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "No Condemnation Stems.zip",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Note from ChatGPT.txt",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Parting Prayer-plus-exemplarish.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Parting Prayer-plus-exemplarish.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Pictures",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Projects",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Read the Fine Print (Remastered x2) Stems.zip",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Read the Fine Print (Remastered x2).mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Read the Fine Print (Remastered x2).wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Read the Fine Print (Remastered).mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Read the Fine Print (Remastered).wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "The Last Streetlight (Section) Stems.zip",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "The Last Streetlight Stems.zip",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Videos",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "Work",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "bigstepper-exemplar.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "bigstepper-exemplar.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "borrowed_flame_update.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "borrowed_flame_update.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "carry the one (Remastered)-exemplar Stems.zip",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "carry the one (Remastered)-exemplar.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "carry the one (Remastered)-exemplar.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "carry the one.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "carry the one.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "chrome-aghbiahbpaijignceidepookljebhfak-Default.desktop",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "costoflove-plus-exemplar.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "costoflove-plus-exemplar.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "endcallrevamp-exemplar.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "endcallrevamp-exemplar.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "eotw-new-exemplar.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "eotw-new-exemplar.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "hisrighteousness-plus.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "hisrighteousness-plus.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "holywater-loungemix-exemplar.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "holywater-loungemix-exemplar.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "llama.cpp",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "llama.cpp-vulkan",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "lomb-plus.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "lomb-plus.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "old_vam_things",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "ovrin.build.json.before-2026-10-10-vasm",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "ovrin_soliton_handoff_2026-09-10.zip",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "pendrop-up2-exemplar.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "pendrop-up2-exemplar.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "pirelli (Remastered) Stems.zip",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "pirelli (Remastered).mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "pirelli (Remastered).wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "reinstall_packages_20260909.txt",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "rust_rewrite",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "scratch",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "sessions",
+        "kind": "directory",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "soliton-mobile-1.0.0.zip",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "steam.desktop",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "stitch_note_based_page_generator.zip",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "third wheel Stems.zip",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "third wheel.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "third wheel.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "vat_of_acid.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "vat_of_acid.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "wayfarer-plus.mp3",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      },
+      {
+        "entry": "wayfarer-plus.wav",
+        "kind": "file",
+        "disposition": "leave_in_place"
+      }
+    ],
+    "staging": {
+      "entry": "namespace_next",
+      "kind": "directory",
+      "disposition": "operator_migration_only"
+    },
+    "private_folder": {
+      "path": ".local/share/ovrin-private",
+      "disposition": "leave_in_place"
+    }
+  },
+  "landing": [
+    {
+      "kind": "campaign_outputs",
+      "role": "memory",
+      "path": "runs/<project>/<campaign>/<task>",
+      "owner": "commissioning campaign",
+      "reason": "Reports, evidence, reviews, scratch and work remain with the campaign"
+    },
+    {
+      "kind": "voice",
+      "role": "memory",
+      "path": "voice",
+      "owner": "voice intake",
+      "reason": "Filed voice material has one source-linked home"
+    },
+    {
+      "kind": "notes_inbox",
+      "role": "memory",
+      "path": "notes/inbox",
+      "owner": "notes intake",
+      "reason": "Unprocessed notes enter the inbox"
+    },
+    {
+      "kind": "chat_records",
+      "role": "memory",
+      "path": "chat",
+      "owner": "chat intake",
+      "reason": "Native histories remain records"
+    },
+    {
+      "kind": "research_reports",
+      "role": "memory",
+      "path": "research",
+      "owner": "research owner",
+      "reason": "Raw research evidence remains in memory"
+    },
+    {
+      "kind": "strategy",
+      "role": "memory",
+      "path": "strategy",
+      "owner": "strategy owner",
+      "reason": "Operational strategy belongs in memory"
+    },
+    {
+      "kind": "notebooks",
+      "role": "memory",
+      "path": "notebooks",
+      "owner": "notebook owner",
+      "reason": "Working notebooks belong in memory"
+    },
+    {
+      "kind": "backups",
+      "role": "archive",
+      "path": "<hold>",
+      "owner": "backup owner",
+      "reason": "Backups and rollback holds are preserved"
+    },
+    {
+      "kind": "retired_material",
+      "role": "archive",
+      "path": "<hold>",
+      "owner": "retiring artifact’s owner",
+      "reason": "Retired material is preserved with its location recorded"
+    },
+    {
+      "kind": "unqualified_concepts",
+      "role": "docs",
+      "path": "ideas",
+      "owner": "proposing owner",
+      "reason": "Concepts wait here until owner, boundary, purpose and canonical root are established"
+    },
+    {
+      "kind": "plans",
+      "role": "docs",
+      "path": "plans",
+      "owner": "planning owner",
+      "reason": "Plans have a declared holding place"
+    },
+    {
+      "kind": "specifications",
+      "role": "docs",
+      "path": "specifications",
+      "owner": "specification owner",
+      "reason": "Unplaced specifications have a declared holding place"
+    },
+    {
+      "kind": "intake",
+      "role": "docs",
+      "path": "intake",
+      "owner": "intake owner",
+      "reason": "Unadmitted documentary material enters intake"
+    },
+    {
+      "kind": "project_documentation",
+      "role": "docs",
+      "path": "<division>/<project>",
+      "owner": "registered project owner",
+      "reason": "Documentation belongs to its named project"
+    },
+    {
+      "kind": "implementation",
+      "role": "project",
+      "path": "<project-key>",
+      "owner": "registered project owner",
+      "reason": "Resolve the project key through projects; implementation belongs in its canonical root"
+    },
+    {
+      "kind": "shared_payload",
+      "role": "stratum",
+      "path": "<accepted-owner>",
+      "owner": "substrate owner",
+      "reason": "Shared payload follows the accepted owner’s reconstruction contract"
+    },
+    {
+      "kind": "media",
+      "role": "host",
+      "path": null,
+      "owner": "operator",
+      "state": "pending_operator_choice",
+      "options": [
+        "stratum",
+        "new_root",
+        "desktop_folders",
+        "qroc_project"
+      ],
+      "disposition": "leave_in_place",
+      "reason": "The media centre’s library location is his choice; no option is applied"
+    }
+  ],
+  "retired_roots": {
+    "02A_ovrin": "02_ovrin",
+    "02B_citium": "03_citium",
+    "02C_zavent": "04_zavent",
+    "03_surface": "05_surface",
+    "04_memory": "06_memory",
+    "02_divisions": null
+  },
+  "consumers": {
+    "role": "memory",
+    "path": "runs/namespace/2026-10-19_namespace_and_memory/design/SWITCH.tsv",
+    "format": "tsv",
+    "state": "prepared_by_T39_completed_at_wave8",
+    "staging_source": {
+      "base": "home",
+      "path": "04_memory/runs/namespace/2026-10-19_namespace_and_memory/design/SWITCH.tsv"
+    },
+    "authority": "The switch set enumerates live consumers; records are not rewritten"
+  },
+  "move_ledger": {
+    "role": "memory",
+    "path": "runs/namespace/2026-10-19_namespace_and_memory/design/MOVE_JOURNAL.tsv",
+    "format": "tsv",
+    "state": "written_by_mover_at_migration",
+    "retired_root_lookup": "retired_roots"
+  },
+  "topology": {
+    "institutional_projection_layer": false,
+    "ancestor_manifest_fallback": "forbidden",
+    "project_source_mode": "package_member",
+    "numbering": "Stable numbers; a new root takes the next free number before 80"
+  }
+}

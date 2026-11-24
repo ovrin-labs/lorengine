@@ -1,0 +1,15 @@
+[package]
+name = "lorengine-t04-checks"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+lorengine = { path = "../.." }
+serde_json = "1.0"
+tempfile = "3.14"
+blake3 = "1.5"
+[[test]]
+name = "retrieval"
+path = "retrieval.rs"
+[[test]]
+name = "exact_anchors"
+path = "exact_anchors.rs"

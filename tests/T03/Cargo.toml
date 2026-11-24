@@ -1,0 +1,12 @@
+[package]
+name = "t03-lineage-tests"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+lorengine = { path = "../.." }
+serde_json = "1.0"
+blake3 = "1.5"
+tempfile = "3.14"
+[[test]]
+name = "lineage"
+path = "lineage.rs"

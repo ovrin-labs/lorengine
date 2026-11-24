@@ -1,0 +1,1284 @@
+{
+  "schema": "lorengine.policy/v2",
+  "authority": [
+    "OC-03 results 2,3",
+    "WAVE12_BRIEF.md orch-l04",
+    "orch-l05_qream_source.md",
+    "OC-03 result 5 (T129, orch-l-next 5 Oct)",
+    "Chief rulings orch-l-T129: package-installed skill link targets count; Work/canonproof left out (T132)",
+    "Namespace table adopted by the chief (orch-n-T070, hand-off namespace-T070-table-handoff-v1); T134",
+    "Dispatcher decision lorengine-decision-row31-1530 option B: campaign work/ and artifacts/ under 04_memory/runs left out (T135)"
+  ],
+  "namespace_roots": {
+    ".agents/skills": "installed skill links: skills live in /example/operator/01_governance/skills and this harness folder holds links to them; a linked skill counts once at its real path",
+    ".claude/skills": "installed skill links: skills live in /example/operator/01_governance/skills and this harness folder holds links to them; a linked skill counts once at its real path",
+    ".codex/skills": "installed skill links: skills live in /example/operator/01_governance/skills and this harness folder holds links to them; a linked skill counts once at its real path"
+  },
+  "external_roots": {
+    "namespace": "@external",
+    "link_sources": [
+      ".agents/skills",
+      ".claude/skills",
+      ".codex/skills"
+    ],
+    "purpose": "Package-installed skills: the resolved folder of a link found directly in an installed skill root, when it lies outside the namespace. Read-only, counted once at its real path; nothing else outside the namespace is admitted."
+  },
+  "document_types": [
+    "anchor",
+    "architecture",
+    "case_study",
+    "charter",
+    "chronicle",
+    "contract",
+    "covenant",
+    "decision_record",
+    "doctrine",
+    "document",
+    "front_door",
+    "idea",
+    "index",
+    "law",
+    "lexicon",
+    "manifesto",
+    "methodology",
+    "operations",
+    "plan",
+    "principles",
+    "protocol",
+    "record",
+    "registry",
+    "research",
+    "roadmap",
+    "skill",
+    "specification",
+    "verification",
+    "content_map"
+  ],
+  "material_classes": [
+    "authored_source",
+    "record",
+    "generated",
+    "runtime_state"
+  ],
+  "future_roots": {
+    "zeno": "02A_ovrin/zeno"
+  },
+  "project_moves": {
+    "02_divisions/citium/qroc": "02B_citium/qroc",
+    "02_divisions/ovrin/soliton": "02A_ovrin/soliton",
+    "02_divisions/citium/enzo": "02B_citium/enzo",
+    "02_divisions/citium/gxst": "02B_citium/gxst",
+    "02_divisions/citium/phod": "02B_citium/phod",
+    "02_divisions/ovrin/distro_os": "02A_ovrin/distro_os",
+    "02_divisions/ovrin/namespace": "02A_ovrin/namespace",
+    "02_divisions/zavent/hymdlr": "02C_zavent/hymdlr",
+    "02_divisions/zavent/zavent_sheets": "02C_zavent/zavent_sheets",
+    "02_divisions/zavent/zerde": "02C_zavent/zerde",
+    "02_divisions/zavent/zetl": "02C_zavent/zetl",
+    "02_divisions/zavent/zpectre": "02C_zavent/zpectre",
+    "02_divisions/citium/research": "02B_citium/research",
+    "02_divisions/citium/methodology": "02B_citium/methodology",
+    "02_divisions/zavent/lorengine": "02C_zavent/lorengine"
+  },
+  "recorded_moves": {
+    "70_stratum/cortex/cortex_architecture.md": "docs/ovrin/zeno/cortex_architecture.md",
+    "02_divisions/ovrin/distro_os/os_architecture.md": "docs/ovrin/distro_os/architecture.md",
+    "02_divisions/ovrin/distro_os/os_roadmap.md": "docs/ovrin/distro_os/roadmap.md",
+    "02_divisions/ovrin/namespace/namespace_design.md": "docs/ovrin/namespace/design.md",
+    "02_divisions/ovrin/namespace/structure_compiler.md": "docs/ovrin/namespace/structure_compiler.md",
+    "02_divisions/zavent/commercial_operations/banking.md": "docs/zavent/commercial_operations/banking.md",
+    "02_divisions/zavent/commercial_operations/entity_structure.md": "docs/zavent/commercial_operations/entity_structure.md",
+    "02_divisions/zavent/commercial_operations/pricing.md": "docs/zavent/commercial_operations/pricing.md",
+    "02_divisions/zavent/commercial_operations/product_portfolio.md": "docs/zavent/commercial_operations/product_portfolio.md",
+    "02_divisions/zavent/commercial_operations/revenue_model.md": "docs/zavent/commercial_operations/revenue_model.md",
+    "02_divisions/citium/enzo/README.md": "docs/citium/enzo/README.md",
+    "02_divisions/citium/gxst/README.md": "docs/citium/gxst/README.md",
+    "02_divisions/citium/phod/README.md": "docs/citium/phod/README.md",
+    "02_divisions/citium/qream/README.md": "docs/citium/qream/README.md",
+    "02_divisions/citium/qroc/README.md": "docs/citium/qroc/README.md",
+    "02_divisions/ovrin/distro_os/README.md": "docs/ovrin/distro_os/README.md",
+    "02_divisions/ovrin/namespace/README.md": "docs/ovrin/namespace/README.md",
+    "02_divisions/ovrin/soliton/README.md": "docs/ovrin/soliton/README.md",
+    "02_divisions/ovrin/zeno/README.md": "docs/ovrin/zeno/README.md",
+    "02_divisions/zavent/commercial_operations/README.md": "docs/zavent/commercial_operations/README.md",
+    "02_divisions/zavent/hymdlr/README.md": "docs/zavent/hymdlr/README.md",
+    "02_divisions/zavent/lorengine/README.md": "docs/zavent/lorengine/lite/README.md",
+    "02_divisions/zavent/zavent_sheets/README.md": "docs/zavent/zavent_sheets/README.md",
+    "02_divisions/zavent/zerde/README.md": "docs/zavent/zerde/README.md",
+    "02_divisions/zavent/zetl/README.md": "docs/zavent/zetl/README.md",
+    "02_divisions/zavent/zpectre/README.md": "docs/zavent/zpectre/README.md"
+  },
+  "max_authored_bytes": 1048576,
+  "rules": [
+    {
+      "id": "private",
+      "kind": "prefix",
+      "patterns": [
+        ".local/share/ovrin-private",
+        ".codex/sessions",
+        ".codex/archived_sessions",
+        ".claude/projects",
+        ".local/share/opencode",
+        ".local/share/voxtype",
+        "04_memory/runs/voice",
+        "04_memory/notes",
+        "04_memory/voice",
+        "04_memory/chat"
+      ],
+      "admission": "exclude",
+      "material": "record",
+      "side": "private",
+      "reason": "Private side (namespace table): his own words, chats, voice and private folder answer only to him in his own sessions, never to an agent doing work; never the standing working index.",
+      "namespaces": [],
+      "prune": true
+    },
+    {
+      "id": "home-personal",
+      "kind": "prefix",
+      "patterns": [
+        "documents",
+        "downloads",
+        "music",
+        "pictures",
+        "videos",
+        "games",
+        "projects"
+      ],
+      "admission": "exclude",
+      "material": "record",
+      "side": "private",
+      "reason": "Ordinary home folders are personal, outside the namespace (namespace table: left out, private).",
+      "namespaces": [],
+      "prune": true
+    },
+    {
+      "id": "campaign-work-copies",
+      "kind": "glob",
+      "patterns": [
+        "04_memory/runs/*/*/work",
+        "04_memory/runs/*/*/work/**",
+        "04_memory/runs/*/*/artifacts",
+        "04_memory/runs/*/*/artifacts/**"
+      ],
+      "admission": "exclude",
+      "material": "generated",
+      "side": "working",
+      "reason": "campaign work copies and result dumps: legacy copies and withheld checks stay out of recall",
+      "namespaces": [
+        "04_memory"
+      ],
+      "prune": true
+    },
+    {
+      "id": "standing-exclusions",
+      "kind": "prefix",
+      "patterns": [
+        "90_archive"
+      ],
+      "admission": "exclude",
+      "material": "record",
+      "side": "working",
+      "reason": "Archive: legacy copies never appear in recall (namespace table).",
+      "namespaces": [],
+      "prune": true
+    },
+    {
+      "id": "proof-scratch",
+      "kind": "prefix",
+      "patterns": [
+        "Work/canonproof"
+      ],
+      "admission": "exclude",
+      "material": "generated",
+      "side": "working",
+      "reason": "proof scratch clones",
+      "namespaces": [
+        "Work"
+      ],
+      "prune": true
+    },
+    {
+      "id": "skill-legacy",
+      "kind": "glob",
+      "patterns": [
+        "{.agents,.claude,.codex}/skills/**/archive",
+        "{.agents,.claude,.codex}/skills/**/archive/**",
+        "{.agents,.claude,.codex}/skills/**/*-previous",
+        "{.agents,.claude,.codex}/skills/**/*-previous/**",
+        "{.agents,.claude,.codex}/skills/**/*-superseded",
+        "{.agents,.claude,.codex}/skills/**/*-superseded/**"
+      ],
+      "admission": "exclude",
+      "material": "authored_source",
+      "side": "working",
+      "namespaces": [
+        ".agents",
+        ".claude",
+        ".codex"
+      ],
+      "prune": true,
+      "reason": "Archived, -previous and superseded skill copies are legacy; only the live installed skill is admitted."
+    },
+    {
+      "id": "legacy-projects",
+      "kind": "prefix",
+      "patterns": [
+        "02_divisions/citium/qroc",
+        "02_divisions/ovrin/soliton",
+        "02_divisions/citium/enzo",
+        "02_divisions/citium/gxst",
+        "02_divisions/citium/phod",
+        "02_divisions/ovrin/distro_os",
+        "02_divisions/ovrin/namespace",
+        "02_divisions/zavent/hymdlr",
+        "02_divisions/zavent/zavent_sheets",
+        "02_divisions/zavent/zerde",
+        "02_divisions/zavent/zetl",
+        "02_divisions/zavent/zpectre",
+        "02_divisions/citium/research",
+        "02_divisions/citium/methodology",
+        "02_divisions/zavent/lorengine",
+        "02_divisions/citium/qream",
+        "docs/plans/rust_rewrite"
+      ],
+      "admission": "exclude",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "Retired implementation or historical rewrite; only the current project source is admitted.",
+      "namespaces": [],
+      "prune": true
+    },
+    {
+      "id": "zeno-legacy",
+      "kind": "glob",
+      "patterns": [
+        "02_divisions/ovrin/zeno/src/**",
+        "02_divisions/ovrin/zeno/core_zig/**",
+        "02_divisions/ovrin/zeno/src-tauri/**",
+        "02_divisions/ovrin/zeno/ui/**",
+        "02_divisions/ovrin/zeno/pi-ovrin/**",
+        "02A_ovrin/zeno/src/**",
+        "02A_ovrin/zeno/core_zig/**",
+        "02A_ovrin/zeno/src-tauri/**",
+        "02A_ovrin/zeno/ui/**",
+        "02A_ovrin/zeno/pi-ovrin/**",
+        "02_divisions/ovrin/zeno/tests/**",
+        "02_divisions/ovrin/zeno/integration_tests/**",
+        "02_divisions/ovrin/zeno/migrations/**",
+        "02A_ovrin/zeno/tests/**",
+        "02A_ovrin/zeno/integration_tests/**",
+        "02A_ovrin/zeno/migrations/**"
+      ],
+      "admission": "exclude",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "Zeno uses its selected harness; older seed/UI/pi implementations are legacy.",
+      "namespaces": [],
+      "prune": true
+    },
+    {
+      "id": "zeno-seed-manifests",
+      "kind": "glob",
+      "patterns": [
+        "02_divisions/ovrin/zeno/Cargo.*",
+        "02_divisions/ovrin/zeno/build.rs",
+        "02A_ovrin/zeno/Cargo.*",
+        "02A_ovrin/zeno/build.rs"
+      ],
+      "admission": "exclude",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "Root package manifest belongs to the retired Zeno seed, not the harness.",
+      "namespaces": [],
+      "prune": true
+    },
+    {
+      "id": "runtime",
+      "kind": "component",
+      "patterns": [
+        ".git",
+        ".hg",
+        ".svn",
+        ".lorengine",
+        ".venv",
+        "venv",
+        "__pycache__",
+        "node_modules",
+        "target",
+        "zig-cache",
+        ".zig-cache",
+        "zig-out",
+        "dist",
+        "build",
+        "_build",
+        ".gradle",
+        ".cxx",
+        ".svelte-kit",
+        ".next",
+        "coverage",
+        "deps",
+        "vendor",
+        "cache",
+        ".cache",
+        "runtime",
+        "state"
+      ],
+      "admission": "exclude",
+      "material": "runtime_state",
+      "side": "working",
+      "reason": "Caches, dependencies, build products and runtime state are regenerable.",
+      "namespaces": [],
+      "prune": true
+    },
+    {
+      "id": "bulk",
+      "kind": "component",
+      "patterns": [
+        "generated",
+        "models",
+        "training",
+        "datasets",
+        "training_data",
+        "result_dumps",
+        "results",
+        "outputs",
+        "logs",
+        "comfyui",
+        "davinci resolve",
+        "resolve",
+        "compiled"
+      ],
+      "admission": "exclude",
+      "material": "generated",
+      "side": "working",
+      "reason": "Bulk/model/training payloads and result dumps are not authored working source.",
+      "namespaces": [],
+      "prune": true
+    },
+    {
+      "id": "legacy-components",
+      "kind": "component",
+      "patterns": [
+        "legacy",
+        "archive",
+        "backups",
+        "backup",
+        "old",
+        "retired",
+        "workbench"
+      ],
+      "admission": "exclude",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "Legacy or backup copies cannot compete with current source.",
+      "namespaces": [],
+      "prune": true
+    },
+    {
+      "id": "secrets",
+      "kind": "name",
+      "patterns": [
+        ".env",
+        ".env.local",
+        ".env.production",
+        "credentials.json",
+        "auth.json",
+        "secrets.json"
+      ],
+      "admission": "exclude",
+      "material": "runtime_state",
+      "side": "working",
+      "reason": "Credentials and account state are never corpus sources.",
+      "namespaces": [],
+      "prune": false
+    },
+    {
+      "id": "payload-types",
+      "kind": "extension",
+      "patterns": [
+        "png",
+        "jpg",
+        "jpeg",
+        "gif",
+        "svg",
+        "ico",
+        "webp",
+        "mp3",
+        "mp4",
+        "wav",
+        "flac",
+        "ogg",
+        "opus",
+        "m4a",
+        "aac",
+        "pdf",
+        "zip",
+        "tar",
+        "gz",
+        "bz2",
+        "xz",
+        "7z",
+        "gguf",
+        "safetensors",
+        "bin",
+        "pt",
+        "pth",
+        "onnx",
+        "db",
+        "sqlite",
+        "sqlite3",
+        "pyc",
+        "so",
+        "o",
+        "a",
+        "exe",
+        "dll",
+        "key",
+        "crt",
+        "pem"
+      ],
+      "admission": "exclude",
+      "material": "generated",
+      "side": "working",
+      "reason": "Media, binaries, database/result payloads and credentials are not searchable authored text.",
+      "namespaces": [],
+      "prune": false
+    },
+    {
+      "id": "symbol-dumps",
+      "kind": "name_glob",
+      "patterns": [
+        "syms_*.txt",
+        "*.symbols.txt"
+      ],
+      "admission": "exclude",
+      "material": "generated",
+      "side": "working",
+      "reason": "Generated symbol listings are result dumps, not current authored source.",
+      "namespaces": [],
+      "prune": false
+    },
+    {
+      "id": "dump-names",
+      "kind": "name",
+      "patterns": [
+        "results.json",
+        "result.json",
+        "metrics.json",
+        "scores.json",
+        "transcript.json",
+        "transcript.corrected.json",
+        "conversations.json",
+        "package-lock.json",
+        "pnpm-lock.yaml",
+        "yarn.lock"
+      ],
+      "admission": "exclude",
+      "material": "generated",
+      "side": "working",
+      "reason": "Result dumps, raw words and generated dependency resolutions do not enter the working index.",
+      "namespaces": [],
+      "prune": false
+    },
+    {
+      "id": "generated-types",
+      "kind": "suffix",
+      "patterns": [
+        ".min.js",
+        ".map",
+        ".log",
+        ".jsonl"
+      ],
+      "admission": "exclude",
+      "material": "generated",
+      "side": "working",
+      "reason": "Minified output, source maps, logs and record streams require their own reader, not standing admission.",
+      "namespaces": [],
+      "prune": false
+    },
+    {
+      "id": "skill-install-state",
+      "kind": "name_glob",
+      "patterns": [
+        ".bucket-*",
+        ".last-complete-round",
+        ".codex-system-skills.marker",
+        ".*.lock"
+      ],
+      "admission": "exclude",
+      "material": "runtime_state",
+      "side": "working",
+      "namespaces": [
+        ".agents",
+        ".claude",
+        ".codex"
+      ],
+      "prune": false,
+      "reason": "Skill sync and install markers and hidden lock files are runtime bookkeeping, not skill material."
+    },
+    {
+      "id": "skill-binary-assets",
+      "kind": "extension",
+      "patterns": [
+        "woff2",
+        "woff",
+        "ttf",
+        "otf",
+        "eot"
+      ],
+      "admission": "exclude",
+      "material": "generated",
+      "side": "working",
+      "namespaces": [
+        ".agents",
+        ".claude",
+        ".codex"
+      ],
+      "prune": false,
+      "reason": "Font binaries bundled with a skill are payloads, not searchable skill text."
+    },
+    {
+      "id": "skill-roots",
+      "kind": "prefix",
+      "patterns": [
+        ".agents/skills",
+        ".claude/skills",
+        ".codex/skills"
+      ],
+      "admission": "index",
+      "material": "authored_source",
+      "side": "working",
+      "namespaces": [
+        ".agents",
+        ".claude",
+        ".codex"
+      ],
+      "prune": false,
+      "reason": "Installed live skills (SKILL.md with its sibling scripts, references and assets) are first-class working material; symlinks are never followed, so a linked skill counts once at its real path."
+    },
+    {
+      "id": "external-skill-targets",
+      "kind": "always",
+      "patterns": [],
+      "admission": "index",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "Package-installed skill: the resolved folder of an installed skill link outside the namespace, read-only, counted once at its real path.",
+      "namespaces": [
+        "@external"
+      ],
+      "prune": false
+    },
+    {
+      "id": "skill-parents",
+      "kind": "name",
+      "patterns": [
+        ".agents",
+        ".claude",
+        ".codex"
+      ],
+      "admission": "list-only",
+      "material": "record",
+      "side": "working",
+      "reason": "The harness folders that hold the installed skill roots are walked to reach them, never admitted.",
+      "namespaces": [
+        ".agents",
+        ".claude",
+        ".codex"
+      ],
+      "prune": false
+    },
+    {
+      "id": "namespace-root",
+      "kind": "name",
+      "patterns": [
+        "namespace-root"
+      ],
+      "admission": "list-only",
+      "material": "record",
+      "side": "working",
+      "reason": "The namespace root itself is walked, never admitted.",
+      "namespaces": [
+        "namespace-root"
+      ],
+      "prune": false
+    },
+    {
+      "id": "codex-store",
+      "kind": "prefix",
+      "patterns": [
+        ".codex"
+      ],
+      "admission": "exclude",
+      "material": "record",
+      "side": "private",
+      "reason": "The Codex store outside its sessions and skills stays untouched until his backup and signature (namespace table: left out, private).",
+      "namespaces": [
+        ".codex"
+      ],
+      "prune": true
+    },
+    {
+      "id": "hidden-settings",
+      "kind": "glob",
+      "patterns": [
+        ".*",
+        ".*/**"
+      ],
+      "admission": "exclude",
+      "material": "runtime_state",
+      "side": "working",
+      "reason": "Hidden settings, caches and toolchains hold accounts and secrets (namespace table: left out).",
+      "namespaces": [],
+      "prune": true
+    },
+    {
+      "id": "namespace-registry",
+      "kind": "name",
+      "patterns": [
+        "ovrin.build.json"
+      ],
+      "admission": "index",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "The one registry of the namespace (namespace table: indexed).",
+      "namespaces": [
+        "ovrin.build.json"
+      ],
+      "prune": false
+    },
+    {
+      "id": "home-guidance",
+      "kind": "name",
+      "patterns": [
+        "agents.md"
+      ],
+      "admission": "list-only",
+      "material": "record",
+      "side": "working",
+      "reason": "Workspace guidance at the home root: not a table row; unchanged (metadata only).",
+      "namespaces": [
+        "AGENTS.md"
+      ],
+      "prune": false
+    },
+    {
+      "id": "stratum-own",
+      "kind": "name",
+      "patterns": [
+        "80_stratum"
+      ],
+      "admission": "list-only",
+      "material": "record",
+      "side": "working",
+      "reason": "The Stratum folder itself is listed (namespace table: listed only).",
+      "namespaces": [
+        "80_stratum"
+      ],
+      "prune": false
+    },
+    {
+      "id": "old-wrapper",
+      "kind": "prefix",
+      "patterns": [
+        "02_divisions"
+      ],
+      "admission": "list-only",
+      "material": "record",
+      "side": "working",
+      "reason": "The old wrapper is emptying; what it still holds is listed, never indexed (namespace table: listed only).",
+      "namespaces": [],
+      "prune": false
+    },
+    {
+      "id": "stratum-manifests",
+      "kind": "name_glob",
+      "patterns": [
+        "readme*",
+        "*manifest*"
+      ],
+      "admission": "list-only",
+      "material": "record",
+      "side": "working",
+      "reason": "Stratum READMEs and reconstruction manifests are listed so they can be found (namespace table: listed only).",
+      "namespaces": [
+        "80_stratum"
+      ],
+      "prune": false
+    },
+    {
+      "id": "stratum-payload",
+      "kind": "prefix",
+      "patterns": [
+        "80_stratum"
+      ],
+      "admission": "exclude",
+      "material": "generated",
+      "side": "working",
+      "reason": "Stratum admits README/manifests only, not infrastructure payloads.",
+      "namespaces": [],
+      "prune": false
+    },
+    {
+      "id": "work-text",
+      "kind": "extension",
+      "patterns": [
+        "rs",
+        "qml",
+        "py",
+        "ts",
+        "tsx",
+        "js",
+        "jsx",
+        "svelte",
+        "css",
+        "scss",
+        "sh",
+        "bash",
+        "ex",
+        "exs",
+        "eex",
+        "heex",
+        "leex",
+        "kt",
+        "c",
+        "h",
+        "cpp",
+        "hpp",
+        "zig",
+        "md",
+        "yaml",
+        "yml",
+        "toml",
+        "el",
+        "nix",
+        "xml",
+        "html",
+        "sql"
+      ],
+      "admission": "index",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "Operational packages and hand-over notes for active work (namespace table: indexed).",
+      "namespaces": [
+        "Work"
+      ],
+      "prune": false
+    },
+    {
+      "id": "work-unsettled",
+      "kind": "prefix",
+      "patterns": [
+        "Work"
+      ],
+      "admission": "list-only",
+      "material": "record",
+      "side": "working",
+      "reason": "Work: material of unknown type is listed by metadata; authored text is indexed by work-text.",
+      "namespaces": [],
+      "prune": true
+    },
+    {
+      "id": "home-loose",
+      "kind": "ungoverned",
+      "patterns": [],
+      "admission": "exclude",
+      "material": "record",
+      "side": "private",
+      "reason": "Loose entries at the home root outside every manifest root: media, archives and stray folders awaiting his placement (namespace table: left out, private).",
+      "namespaces": [],
+      "prune": true
+    },
+    {
+      "id": "governed-json",
+      "kind": "extension",
+      "patterns": [
+        "json"
+      ],
+      "admission": "index",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "Governed registries and fixed decision records are working canon.",
+      "namespaces": [
+        "00_constitution",
+        "01_governance"
+      ],
+      "prune": false
+    },
+    {
+      "id": "manifest-json",
+      "kind": "name_glob",
+      "patterns": [
+        "package.json",
+        "tsconfig*.json",
+        "*manifest*.json",
+        "ovrin.build.json"
+      ],
+      "admission": "index",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "Authored native manifests configure the current tool.",
+      "namespaces": [],
+      "prune": false
+    },
+    {
+      "id": "native-text-manifests",
+      "kind": "name",
+      "patterns": [
+        "requirements.txt",
+        "cmakelists.txt",
+        "robots.txt",
+        "llms.txt",
+        "notice.txt"
+      ],
+      "admission": "index",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "Native dependency, publication and license manifests are authored package material.",
+      "namespaces": [],
+      "prune": false
+    },
+    {
+      "id": "authored-prompt-text",
+      "kind": "glob",
+      "patterns": [
+        "02*/**/assets/prompts/*.txt"
+      ],
+      "admission": "index",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "Current tool prompt templates are authored source, not result text.",
+      "namespaces": [],
+      "prune": false
+    },
+    {
+      "id": "source-text",
+      "kind": "extension",
+      "patterns": [
+        "rs",
+        "qml",
+        "py",
+        "ts",
+        "tsx",
+        "js",
+        "jsx",
+        "svelte",
+        "css",
+        "scss",
+        "sh",
+        "bash",
+        "ex",
+        "exs",
+        "eex",
+        "heex",
+        "leex",
+        "kt",
+        "c",
+        "h",
+        "cpp",
+        "hpp",
+        "zig",
+        "md",
+        "yaml",
+        "yml",
+        "toml",
+        "el",
+        "nix",
+        "xml",
+        "html",
+        "sql"
+      ],
+      "admission": "index",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "Current authored source, governed documents and native text manifests are working material.",
+      "namespaces": [],
+      "prune": false
+    },
+    {
+      "id": "native-text-names",
+      "kind": "name",
+      "patterns": [
+        "makefile",
+        "dockerfile",
+        "license",
+        "copying"
+      ],
+      "admission": "index",
+      "material": "authored_source",
+      "side": "working",
+      "reason": "Native authored package text is working material.",
+      "namespaces": [],
+      "prune": false
+    },
+    {
+      "id": "unknown",
+      "kind": "always",
+      "patterns": [],
+      "admission": "list-only",
+      "material": "record",
+      "side": "working",
+      "reason": "Unknown material is listed by metadata until its governing class is known.",
+      "namespaces": [],
+      "prune": false
+    }
+  ],
+  "default_visibility": "institution; explicit metadata overrides defaults; no content visibility inferred by census",
+  "campaign_sources": [
+    "/example/operator/04_memory/runs/qream/2026-10-04_gui_frame/work/T723/candidate/qream",
+    "/example/operator/04_memory/runs/qream/2026-10-04_gui_frame/work/T722W2/candidate/t3code/apps/web/src/qream"
+  ],
+  "source_presence_note": "QREAM located in campaign work only; standing source awaiting migration. Future roots are prospective, never required to exist.",
+  "namespace_table": [
+    {
+      "area": "Constitution",
+      "path": "00_constitution",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Governance",
+      "path": "01_governance",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "OVRIN division",
+      "path": "02A_ovrin",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Citium division",
+      "path": "02B_citium",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Zavent division",
+      "path": "02C_zavent",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Surface",
+      "path": "03_surface",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Memory",
+      "path": "04_memory",
+      "treatment": "listed only",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Stratum",
+      "path": "80_stratum",
+      "treatment": "listed only",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Archive",
+      "path": "90_archive",
+      "treatment": "left out",
+      "side": "working",
+      "his_call": true
+    },
+    {
+      "area": "Docs",
+      "path": "docs",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Work",
+      "path": "Work",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Project registry",
+      "path": "ovrin.build.json",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Old wrapper",
+      "path": "02_divisions",
+      "treatment": "listed only",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "OVRIN distro_os",
+      "path": "02A_ovrin/distro_os",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "OVRIN namespace",
+      "path": "02A_ovrin/namespace",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Soliton",
+      "path": "02A_ovrin/soliton",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Zeno",
+      "path": "02A_ovrin/zeno",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Enzo",
+      "path": "02B_citium/enzo",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "GXST",
+      "path": "02B_citium/gxst",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "PHOD",
+      "path": "02B_citium/phod",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Q-ROC",
+      "path": "02B_citium/qroc",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "QREAM",
+      "path": "02B_citium/qream",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Methodology",
+      "path": "02B_citium/methodology",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Research",
+      "path": "02B_citium/research",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": true
+    },
+    {
+      "area": "HYMDLR",
+      "path": "02C_zavent/hymdlr",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Lorengine",
+      "path": "02C_zavent/lorengine",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Zavent Sheets",
+      "path": "02C_zavent/zavent_sheets",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Zerde",
+      "path": "02C_zavent/zerde",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Z-ETL",
+      "path": "02C_zavent/zetl",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Zpectre",
+      "path": "02C_zavent/zpectre",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Memory: runs",
+      "path": "04_memory/runs",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Memory: corrected voice transcripts",
+      "path": "04_memory/runs/voice",
+      "treatment": "indexed",
+      "side": "private",
+      "his_call": false
+    },
+    {
+      "area": "ChatGPT export",
+      "path": "ChatGPT export (location named by OC-03 part 2's reader; not opened)",
+      "treatment": "indexed",
+      "side": "private",
+      "his_call": false
+    },
+    {
+      "area": "Memory: strategy",
+      "path": "04_memory/strategy",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Memory: context",
+      "path": "04_memory/context",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Memory: tracker",
+      "path": "04_memory/tracker",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Memory: triage",
+      "path": "04_memory/triage",
+      "treatment": "listed only",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Memory: notes",
+      "path": "04_memory/notes",
+      "treatment": "indexed",
+      "side": "private",
+      "his_call": true
+    },
+    {
+      "area": "Memory: voice",
+      "path": "04_memory/voice",
+      "treatment": "indexed",
+      "side": "private",
+      "his_call": false
+    },
+    {
+      "area": "Memory: chat",
+      "path": "04_memory/chat",
+      "treatment": "indexed",
+      "side": "private",
+      "his_call": false
+    },
+    {
+      "area": "Home-root loose files",
+      "path": "~/ (loose files: audio, stems, ZIPs, photo, text notes, tarball, stray folders)",
+      "treatment": "left out",
+      "side": "private",
+      "his_call": true
+    },
+    {
+      "area": "Hidden settings",
+      "path": "~/.* (dotfiles and dot-folders: .config, .cache, .cargo, .npm, …)",
+      "treatment": "left out",
+      "side": "working",
+      "his_call": false
+    },
+    {
+      "area": "Ordinary home folders",
+      "path": "~/Documents ~/Downloads ~/Music ~/Pictures ~/Videos ~/Games ~/Projects",
+      "treatment": "left out",
+      "side": "private",
+      "his_call": false
+    },
+    {
+      "area": "Private folder",
+      "path": "~/.local/share/ovrin-private",
+      "treatment": "left out",
+      "side": "private",
+      "his_call": true
+    },
+    {
+      "area": "Voice store",
+      "path": "~/.local/share/voxtype/meetings",
+      "treatment": "left out",
+      "side": "private",
+      "his_call": false
+    },
+    {
+      "area": "Claude chat store",
+      "path": "~/.claude/projects",
+      "treatment": "indexed",
+      "side": "private",
+      "his_call": false
+    },
+    {
+      "area": "Codex chat sessions",
+      "path": "~/.codex/sessions",
+      "treatment": "indexed",
+      "side": "private",
+      "his_call": false
+    },
+    {
+      "area": "Codex store",
+      "path": "~/.codex (the 793 GB store, outside sessions)",
+      "treatment": "left out",
+      "side": "private",
+      "his_call": false
+    },
+    {
+      "area": "OpenCode chat store",
+      "path": "OpenCode's native history folder",
+      "treatment": "indexed",
+      "side": "private",
+      "his_call": false
+    },
+    {
+      "area": "Installed skills",
+      "path": "~/.claude/skills",
+      "treatment": "indexed",
+      "side": "working",
+      "his_call": false
+    }
+  ]
+}

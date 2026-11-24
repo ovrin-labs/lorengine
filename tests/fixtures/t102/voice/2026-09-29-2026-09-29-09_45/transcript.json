@@ -1,0 +1,35 @@
+{
+  "segments": [
+    {
+      "id": 0,
+      "start_ms": 0,
+      "end_ms": 30000,
+      "text": "Synthetic orchard note 613. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 0
+    },
+    {
+      "id": 0,
+      "start_ms": 30000,
+      "end_ms": 60000,
+      "text": "Synthetic orchard note 614. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 2
+    },
+    {
+      "id": 0,
+      "start_ms": 60000,
+      "end_ms": 66260,
+      "text": "Synthetic orchard note 615. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 4
+    }
+  ],
+  "total_chunks": 6
+}

@@ -1,0 +1,1395 @@
+{
+  "segments": [
+    {
+      "id": 0,
+      "start_ms": 0,
+      "end_ms": 30000,
+      "text": "Synthetic orchard note 616. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 0
+    },
+    {
+      "id": 0,
+      "start_ms": 30000,
+      "end_ms": 60000,
+      "text": "Synthetic orchard note 617. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 2
+    },
+    {
+      "id": 0,
+      "start_ms": 60000,
+      "end_ms": 90000,
+      "text": "Synthetic orchard note 618. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 4
+    },
+    {
+      "id": 0,
+      "start_ms": 90000,
+      "end_ms": 120000,
+      "text": "Synthetic orchard note 619. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 6
+    },
+    {
+      "id": 0,
+      "start_ms": 120000,
+      "end_ms": 150000,
+      "text": "Synthetic orchard note 620. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 8
+    },
+    {
+      "id": 0,
+      "start_ms": 150000,
+      "end_ms": 180000,
+      "text": "Synthetic orchard note 621. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 10
+    },
+    {
+      "id": 0,
+      "start_ms": 180000,
+      "end_ms": 210000,
+      "text": "Synthetic orchard note 622. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 12
+    },
+    {
+      "id": 0,
+      "start_ms": 210000,
+      "end_ms": 240000,
+      "text": "Synthetic orchard note 623. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 14
+    },
+    {
+      "id": 0,
+      "start_ms": 240000,
+      "end_ms": 270000,
+      "text": "Synthetic orchard note 624. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 16
+    },
+    {
+      "id": 0,
+      "start_ms": 270000,
+      "end_ms": 300000,
+      "text": "Synthetic orchard note 625. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 18
+    },
+    {
+      "id": 0,
+      "start_ms": 300000,
+      "end_ms": 330000,
+      "text": "Synthetic orchard note 626. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 20
+    },
+    {
+      "id": 0,
+      "start_ms": 330000,
+      "end_ms": 360000,
+      "text": "Synthetic orchard note 627. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 22
+    },
+    {
+      "id": 0,
+      "start_ms": 360000,
+      "end_ms": 390000,
+      "text": "Synthetic orchard note 628. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 24
+    },
+    {
+      "id": 0,
+      "start_ms": 390000,
+      "end_ms": 420000,
+      "text": "Synthetic orchard note 629. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 26
+    },
+    {
+      "id": 0,
+      "start_ms": 420000,
+      "end_ms": 450000,
+      "text": "Synthetic orchard note 630. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 28
+    },
+    {
+      "id": 0,
+      "start_ms": 450000,
+      "end_ms": 480000,
+      "text": "Synthetic orchard note 631. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 30
+    },
+    {
+      "id": 0,
+      "start_ms": 480000,
+      "end_ms": 510000,
+      "text": "Synthetic orchard note 632. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 32
+    },
+    {
+      "id": 0,
+      "start_ms": 510000,
+      "end_ms": 540000,
+      "text": "Synthetic orchard note 633. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 34
+    },
+    {
+      "id": 0,
+      "start_ms": 540000,
+      "end_ms": 570000,
+      "text": "Synthetic orchard note 634. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 36
+    },
+    {
+      "id": 0,
+      "start_ms": 570000,
+      "end_ms": 600000,
+      "text": "Synthetic orchard note 635. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 38
+    },
+    {
+      "id": 0,
+      "start_ms": 600000,
+      "end_ms": 630000,
+      "text": "Synthetic orchard note 636. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 40
+    },
+    {
+      "id": 0,
+      "start_ms": 630000,
+      "end_ms": 660000,
+      "text": "Synthetic orchard note 637. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 42
+    },
+    {
+      "id": 0,
+      "start_ms": 660000,
+      "end_ms": 690000,
+      "text": "Synthetic orchard note 638. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 44
+    },
+    {
+      "id": 0,
+      "start_ms": 690000,
+      "end_ms": 720000,
+      "text": "Synthetic orchard note 639. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 46
+    },
+    {
+      "id": 0,
+      "start_ms": 720000,
+      "end_ms": 750000,
+      "text": "Synthetic orchard note 640. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 48
+    },
+    {
+      "id": 0,
+      "start_ms": 750000,
+      "end_ms": 780000,
+      "text": "Synthetic orchard note 641. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 50
+    },
+    {
+      "id": 0,
+      "start_ms": 780000,
+      "end_ms": 810000,
+      "text": "Synthetic orchard note 642. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 52
+    },
+    {
+      "id": 0,
+      "start_ms": 810000,
+      "end_ms": 840000,
+      "text": "Synthetic orchard note 643. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 54
+    },
+    {
+      "id": 0,
+      "start_ms": 840000,
+      "end_ms": 870000,
+      "text": "Synthetic orchard note 644. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 56
+    },
+    {
+      "id": 0,
+      "start_ms": 870000,
+      "end_ms": 900000,
+      "text": "Synthetic orchard note 645. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 58
+    },
+    {
+      "id": 0,
+      "start_ms": 900000,
+      "end_ms": 930000,
+      "text": "Synthetic orchard note 646. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 60
+    },
+    {
+      "id": 0,
+      "start_ms": 930000,
+      "end_ms": 960000,
+      "text": "Synthetic orchard note 647. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 62
+    },
+    {
+      "id": 0,
+      "start_ms": 960000,
+      "end_ms": 990000,
+      "text": "Synthetic orchard note 648. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 64
+    },
+    {
+      "id": 0,
+      "start_ms": 990000,
+      "end_ms": 1020000,
+      "text": "Synthetic orchard note 649. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 66
+    },
+    {
+      "id": 0,
+      "start_ms": 1020000,
+      "end_ms": 1050000,
+      "text": "Synthetic orchard note 650. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 68
+    },
+    {
+      "id": 0,
+      "start_ms": 1050000,
+      "end_ms": 1080000,
+      "text": "Synthetic orchard note 651. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 70
+    },
+    {
+      "id": 0,
+      "start_ms": 1080000,
+      "end_ms": 1110000,
+      "text": "Synthetic orchard note 652. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 72
+    },
+    {
+      "id": 0,
+      "start_ms": 1110000,
+      "end_ms": 1140000,
+      "text": "Synthetic orchard note 653. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 74
+    },
+    {
+      "id": 0,
+      "start_ms": 1140000,
+      "end_ms": 1170000,
+      "text": "Synthetic orchard note 654. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 76
+    },
+    {
+      "id": 0,
+      "start_ms": 1170000,
+      "end_ms": 1200000,
+      "text": "Synthetic orchard note 655. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 78
+    },
+    {
+      "id": 0,
+      "start_ms": 1200000,
+      "end_ms": 1230000,
+      "text": "Synthetic orchard note 656. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 80
+    },
+    {
+      "id": 0,
+      "start_ms": 1230000,
+      "end_ms": 1260000,
+      "text": "Synthetic orchard note 657. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 82
+    },
+    {
+      "id": 0,
+      "start_ms": 1260000,
+      "end_ms": 1290000,
+      "text": "Synthetic orchard note 658. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 84
+    },
+    {
+      "id": 0,
+      "start_ms": 1290000,
+      "end_ms": 1320000,
+      "text": "Synthetic orchard note 659. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 86
+    },
+    {
+      "id": 0,
+      "start_ms": 1320000,
+      "end_ms": 1350000,
+      "text": "Synthetic orchard note 660. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 88
+    },
+    {
+      "id": 0,
+      "start_ms": 1350000,
+      "end_ms": 1380000,
+      "text": "Synthetic orchard note 661. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 90
+    },
+    {
+      "id": 0,
+      "start_ms": 1380000,
+      "end_ms": 1410000,
+      "text": "Synthetic orchard note 662. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 92
+    },
+    {
+      "id": 0,
+      "start_ms": 1410000,
+      "end_ms": 1440000,
+      "text": "Synthetic orchard note 663. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 94
+    },
+    {
+      "id": 0,
+      "start_ms": 1440000,
+      "end_ms": 1470000,
+      "text": "Synthetic orchard note 664. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 96
+    },
+    {
+      "id": 0,
+      "start_ms": 1470000,
+      "end_ms": 1500000,
+      "text": "Synthetic orchard note 665. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 98
+    },
+    {
+      "id": 0,
+      "start_ms": 1500000,
+      "end_ms": 1530000,
+      "text": "Synthetic orchard note 666. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 100
+    },
+    {
+      "id": 0,
+      "start_ms": 1530000,
+      "end_ms": 1560000,
+      "text": "Synthetic orchard note 667. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 102
+    },
+    {
+      "id": 0,
+      "start_ms": 1560000,
+      "end_ms": 1590000,
+      "text": "Synthetic orchard note 668. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 104
+    },
+    {
+      "id": 0,
+      "start_ms": 1590000,
+      "end_ms": 1620000,
+      "text": "Synthetic orchard note 669. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 106
+    },
+    {
+      "id": 0,
+      "start_ms": 1620000,
+      "end_ms": 1650000,
+      "text": "Synthetic orchard note 670. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 108
+    },
+    {
+      "id": 0,
+      "start_ms": 1650000,
+      "end_ms": 1680000,
+      "text": "Synthetic orchard note 671. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 110
+    },
+    {
+      "id": 0,
+      "start_ms": 1680000,
+      "end_ms": 1710000,
+      "text": "Synthetic orchard note 672. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 112
+    },
+    {
+      "id": 0,
+      "start_ms": 1710000,
+      "end_ms": 1740000,
+      "text": "Synthetic orchard note 673. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 114
+    },
+    {
+      "id": 0,
+      "start_ms": 1740000,
+      "end_ms": 1770000,
+      "text": "Synthetic orchard note 674. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 116
+    },
+    {
+      "id": 0,
+      "start_ms": 1770000,
+      "end_ms": 1800000,
+      "text": "Synthetic orchard note 675. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 118
+    },
+    {
+      "id": 0,
+      "start_ms": 1800000,
+      "end_ms": 1830000,
+      "text": "Synthetic orchard note 676. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 120
+    },
+    {
+      "id": 0,
+      "start_ms": 1830000,
+      "end_ms": 1860000,
+      "text": "Synthetic orchard note 677. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 122
+    },
+    {
+      "id": 0,
+      "start_ms": 1860000,
+      "end_ms": 1890000,
+      "text": "Synthetic orchard note 678. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 124
+    },
+    {
+      "id": 0,
+      "start_ms": 1890000,
+      "end_ms": 1920000,
+      "text": "Synthetic orchard note 679. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 126
+    },
+    {
+      "id": 0,
+      "start_ms": 1920000,
+      "end_ms": 1950000,
+      "text": "Synthetic orchard note 680. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 128
+    },
+    {
+      "id": 0,
+      "start_ms": 1950000,
+      "end_ms": 1980000,
+      "text": "Synthetic orchard note 681. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 130
+    },
+    {
+      "id": 0,
+      "start_ms": 1980000,
+      "end_ms": 2010000,
+      "text": "Synthetic orchard note 682. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 132
+    },
+    {
+      "id": 0,
+      "start_ms": 2010000,
+      "end_ms": 2040000,
+      "text": "Synthetic orchard note 683. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 134
+    },
+    {
+      "id": 0,
+      "start_ms": 2040000,
+      "end_ms": 2070000,
+      "text": "Synthetic orchard note 684. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 136
+    },
+    {
+      "id": 0,
+      "start_ms": 2070000,
+      "end_ms": 2100000,
+      "text": "Synthetic orchard note 685. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 138
+    },
+    {
+      "id": 0,
+      "start_ms": 2100000,
+      "end_ms": 2130000,
+      "text": "Synthetic orchard note 686. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 140
+    },
+    {
+      "id": 0,
+      "start_ms": 2130000,
+      "end_ms": 2160000,
+      "text": "Synthetic orchard note 687. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 142
+    },
+    {
+      "id": 0,
+      "start_ms": 2160000,
+      "end_ms": 2190000,
+      "text": "Synthetic orchard note 688. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 144
+    },
+    {
+      "id": 0,
+      "start_ms": 2190000,
+      "end_ms": 2220000,
+      "text": "Synthetic orchard note 689. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 146
+    },
+    {
+      "id": 0,
+      "start_ms": 2220000,
+      "end_ms": 2250000,
+      "text": "Synthetic orchard note 690. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 148
+    },
+    {
+      "id": 0,
+      "start_ms": 2250000,
+      "end_ms": 2280000,
+      "text": "Synthetic orchard note 691. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 150
+    },
+    {
+      "id": 0,
+      "start_ms": 2280000,
+      "end_ms": 2310000,
+      "text": "Synthetic orchard note 692. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 152
+    },
+    {
+      "id": 0,
+      "start_ms": 2310000,
+      "end_ms": 2340000,
+      "text": "Synthetic orchard note 693. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 154
+    },
+    {
+      "id": 0,
+      "start_ms": 2340000,
+      "end_ms": 2370000,
+      "text": "Synthetic orchard note 694. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 156
+    },
+    {
+      "id": 0,
+      "start_ms": 2370000,
+      "end_ms": 2400000,
+      "text": "Synthetic orchard note 695. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 158
+    },
+    {
+      "id": 0,
+      "start_ms": 2400000,
+      "end_ms": 2430000,
+      "text": "Synthetic orchard note 696. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 160
+    },
+    {
+      "id": 0,
+      "start_ms": 2430000,
+      "end_ms": 2460000,
+      "text": "Synthetic orchard note 697. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 162
+    },
+    {
+      "id": 0,
+      "start_ms": 2460000,
+      "end_ms": 2490000,
+      "text": "Synthetic orchard note 698. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 164
+    },
+    {
+      "id": 0,
+      "start_ms": 2490000,
+      "end_ms": 2520000,
+      "text": "Synthetic orchard note 699. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 166
+    },
+    {
+      "id": 0,
+      "start_ms": 2520000,
+      "end_ms": 2550000,
+      "text": "Synthetic orchard note 700. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 168
+    },
+    {
+      "id": 0,
+      "start_ms": 2550000,
+      "end_ms": 2580000,
+      "text": "Synthetic orchard note 701. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 170
+    },
+    {
+      "id": 0,
+      "start_ms": 2580000,
+      "end_ms": 2610000,
+      "text": "Synthetic orchard note 702. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 172
+    },
+    {
+      "id": 0,
+      "start_ms": 2610000,
+      "end_ms": 2640000,
+      "text": "Synthetic orchard note 703. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 174
+    },
+    {
+      "id": 0,
+      "start_ms": 2640000,
+      "end_ms": 2670000,
+      "text": "Synthetic orchard note 704. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 176
+    },
+    {
+      "id": 0,
+      "start_ms": 2670000,
+      "end_ms": 2700000,
+      "text": "Synthetic orchard note 705. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 178
+    },
+    {
+      "id": 0,
+      "start_ms": 2700000,
+      "end_ms": 2730000,
+      "text": "Synthetic orchard note 706. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 180
+    },
+    {
+      "id": 0,
+      "start_ms": 2730000,
+      "end_ms": 2760000,
+      "text": "Synthetic orchard note 707. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 182
+    },
+    {
+      "id": 0,
+      "start_ms": 2760000,
+      "end_ms": 2790000,
+      "text": "Synthetic orchard note 708. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 184
+    },
+    {
+      "id": 0,
+      "start_ms": 2790000,
+      "end_ms": 2820000,
+      "text": "Synthetic orchard note 709. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 186
+    },
+    {
+      "id": 0,
+      "start_ms": 2820000,
+      "end_ms": 2850000,
+      "text": "Synthetic orchard note 710. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 188
+    },
+    {
+      "id": 0,
+      "start_ms": 2850000,
+      "end_ms": 2880000,
+      "text": "Synthetic orchard note 711. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 190
+    },
+    {
+      "id": 0,
+      "start_ms": 2880000,
+      "end_ms": 2910000,
+      "text": "Synthetic orchard note 712. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 192
+    },
+    {
+      "id": 0,
+      "start_ms": 2910000,
+      "end_ms": 2940000,
+      "text": "Synthetic orchard note 713. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 194
+    },
+    {
+      "id": 0,
+      "start_ms": 2940000,
+      "end_ms": 2970000,
+      "text": "Synthetic orchard note 714. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 196
+    },
+    {
+      "id": 0,
+      "start_ms": 2970000,
+      "end_ms": 3000000,
+      "text": "Synthetic orchard note 715. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 198
+    },
+    {
+      "id": 0,
+      "start_ms": 3000000,
+      "end_ms": 3030000,
+      "text": "Synthetic orchard note 716. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 200
+    },
+    {
+      "id": 0,
+      "start_ms": 3030000,
+      "end_ms": 3060000,
+      "text": "Synthetic orchard note 717. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 202
+    },
+    {
+      "id": 0,
+      "start_ms": 3060000,
+      "end_ms": 3090000,
+      "text": "Synthetic orchard note 718. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 204
+    },
+    {
+      "id": 0,
+      "start_ms": 3090000,
+      "end_ms": 3120000,
+      "text": "Synthetic orchard note 719. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 206
+    },
+    {
+      "id": 0,
+      "start_ms": 3120000,
+      "end_ms": 3150000,
+      "text": "Synthetic orchard note 720. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 208
+    },
+    {
+      "id": 0,
+      "start_ms": 3150000,
+      "end_ms": 3180000,
+      "text": "Synthetic orchard note 721. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 210
+    },
+    {
+      "id": 0,
+      "start_ms": 3180000,
+      "end_ms": 3210000,
+      "text": "Synthetic orchard note 722. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 212
+    },
+    {
+      "id": 0,
+      "start_ms": 3210000,
+      "end_ms": 3240000,
+      "text": "Synthetic orchard note 723. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 214
+    },
+    {
+      "id": 0,
+      "start_ms": 3240000,
+      "end_ms": 3270000,
+      "text": "Synthetic orchard note 724. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 216
+    },
+    {
+      "id": 0,
+      "start_ms": 3270000,
+      "end_ms": 3300000,
+      "text": "Synthetic orchard note 725. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 218
+    },
+    {
+      "id": 0,
+      "start_ms": 3300000,
+      "end_ms": 3330000,
+      "text": "Synthetic orchard note 726. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 220
+    },
+    {
+      "id": 0,
+      "start_ms": 3330000,
+      "end_ms": 3360000,
+      "text": "Synthetic orchard note 727. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 222
+    },
+    {
+      "id": 0,
+      "start_ms": 3360000,
+      "end_ms": 3390000,
+      "text": "Synthetic orchard note 728. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 224
+    },
+    {
+      "id": 0,
+      "start_ms": 3390000,
+      "end_ms": 3420000,
+      "text": "Synthetic orchard note 729. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 226
+    },
+    {
+      "id": 0,
+      "start_ms": 3420000,
+      "end_ms": 3450000,
+      "text": "Synthetic orchard note 730. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 228
+    },
+    {
+      "id": 0,
+      "start_ms": 3450000,
+      "end_ms": 3480000,
+      "text": "Synthetic orchard note 731. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 230
+    },
+    {
+      "id": 0,
+      "start_ms": 3480000,
+      "end_ms": 3510000,
+      "text": "Synthetic orchard note 732. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 232
+    },
+    {
+      "id": 0,
+      "start_ms": 3510000,
+      "end_ms": 3540000,
+      "text": "Synthetic orchard note 733. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 234
+    },
+    {
+      "id": 0,
+      "start_ms": 3540000,
+      "end_ms": 3570000,
+      "text": "Synthetic orchard note 734. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 236
+    },
+    {
+      "id": 0,
+      "start_ms": 3570000,
+      "end_ms": 3600000,
+      "text": "Synthetic orchard note 735. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 238
+    },
+    {
+      "id": 0,
+      "start_ms": 3600000,
+      "end_ms": 3630000,
+      "text": "Synthetic orchard note 736. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 240
+    },
+    {
+      "id": 0,
+      "start_ms": 3630000,
+      "end_ms": 3660000,
+      "text": "Synthetic orchard note 737. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 242
+    },
+    {
+      "id": 0,
+      "start_ms": 3660000,
+      "end_ms": 3690000,
+      "text": "Synthetic orchard note 738. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 244
+    },
+    {
+      "id": 0,
+      "start_ms": 3690000,
+      "end_ms": 3720000,
+      "text": "Synthetic orchard note 739. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 246
+    },
+    {
+      "id": 0,
+      "start_ms": 3720000,
+      "end_ms": 3750000,
+      "text": "Synthetic orchard note 740. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 248
+    },
+    {
+      "id": 0,
+      "start_ms": 3750000,
+      "end_ms": 3780000,
+      "text": "Synthetic orchard note 741. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 250
+    },
+    {
+      "id": 0,
+      "start_ms": 3780000,
+      "end_ms": 3810000,
+      "text": "Synthetic orchard note 742. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 252
+    },
+    {
+      "id": 0,
+      "start_ms": 3810000,
+      "end_ms": 3840000,
+      "text": "Synthetic orchard note 743. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 254
+    },
+    {
+      "id": 0,
+      "start_ms": 3840000,
+      "end_ms": 3870000,
+      "text": "Synthetic orchard note 744. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 256
+    },
+    {
+      "id": 0,
+      "start_ms": 3870000,
+      "end_ms": 3900000,
+      "text": "Synthetic orchard note 745. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 258
+    },
+    {
+      "id": 0,
+      "start_ms": 3900000,
+      "end_ms": 3930000,
+      "text": "Synthetic orchard note 746. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 260
+    },
+    {
+      "id": 0,
+      "start_ms": 3930000,
+      "end_ms": 3960000,
+      "text": "Synthetic orchard note 747. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 262
+    },
+    {
+      "id": 0,
+      "start_ms": 3960000,
+      "end_ms": 3990000,
+      "text": "Synthetic orchard note 748. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 264
+    },
+    {
+      "id": 0,
+      "start_ms": 3990000,
+      "end_ms": 4020000,
+      "text": "Synthetic orchard note 749. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 266
+    },
+    {
+      "id": 0,
+      "start_ms": 4020000,
+      "end_ms": 4050000,
+      "text": "Synthetic orchard note 750. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 268
+    },
+    {
+      "id": 0,
+      "start_ms": 4050000,
+      "end_ms": 4080000,
+      "text": "Synthetic orchard note 751. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 270
+    },
+    {
+      "id": 0,
+      "start_ms": 4080000,
+      "end_ms": 4110000,
+      "text": "Synthetic orchard note 752. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 272
+    },
+    {
+      "id": 0,
+      "start_ms": 4110000,
+      "end_ms": 4140000,
+      "text": "Synthetic orchard note 753. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 274
+    },
+    {
+      "id": 0,
+      "start_ms": 4140000,
+      "end_ms": 4165247,
+      "text": "Synthetic orchard note 754. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 276
+    }
+  ],
+  "total_chunks": 278
+}

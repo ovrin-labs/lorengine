@@ -1,0 +1,14 @@
+# Explicit project config. Set a static model path/hash before embedding.
+# The query-store recall example needs no embedding model.
+[corpus]
+roots = ["."]
+[indexing]
+policy_v2 = false
+store = "light"
+auto_index = false
+[embedding]
+backend = "static"
+device = "cpu"
+dimensions = 256
+[rerank]
+enabled = false

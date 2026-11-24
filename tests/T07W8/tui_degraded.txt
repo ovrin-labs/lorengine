@@ -1,0 +1,13 @@
+LORENGINE | /example/operator/04_memory/runs/lorengine/2026-10-01_standalone_campaign/work/T07/w8/data
+State: "socket_present" | freshness: "unknown" | generation: "1790902232231-3aff7c0fa99f411a96bd352bb3b09e5f"
+Query: retention floor generations | scope: all | excluded chunks 0 paths 0 | boosts 0
+semantic: blocked — semantic plane unavailable: invalid configuration: embedding model does not exist: /example/operator/04_memory/runs/lorengine/2026-10-01_
+Job: not observed; o explicitly observes, v reads exact known status
+> source reports/lorengine/T05_generation_lifecycle.md:15-22
+ source reports/lorengine/T05_generation_lifecycle.md:54-60
+ source reports/lorengine/T07_integrate_and_stage.md:29-48
+ source reports/lorengine/T08_independent_acceptance.md:74-78
+ source reports/lorengine/T07_integrate_and_stage.md:48-54
+/ search j/k move d detail c scope b boost x chunk exclude e path exclude z reset
+o observe job v job status n cancel r inspect h health a preview y apply s start t stop l lock u unlock q quit
+

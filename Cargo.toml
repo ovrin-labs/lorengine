@@ -1,0 +1,87 @@
+[package]
+name = "lorengine"
+version = "0.4.0-mb.30"
+edition = "2021"
+rust-version = "1.94"
+description = "Local-first, authority-aware semantic context engine"
+license = "Apache-2.0"
+authors = ["ovrinco <contributing@ovrinlabs.ca>"]
+publish = false
+autobins = false
+
+[lib]
+name = "lorengine"
+path = "src/lib.rs"
+
+[[bin]]
+name = "lorengine"
+path = "src/bin/lorengine.rs"
+
+[[bin]]
+name = "lorengd"
+path = "src/bin/lorengd.rs"
+
+[[bin]]
+name = "lorengine-tui"
+path = "src/bin/lorengine-tui.rs"
+
+[[test]]
+name = "t01_contracts"
+path = "tests/T01/contracts.rs"
+
+[[test]]
+name = "t01_retention_config_v3"
+path = "tests/T01/retention_config_v3.rs"
+
+[features]
+bundled-sqlite = ["rusqlite/bundled"]
+
+[dependencies]
+sha2 = "0.10"
+rusqlite = { version = "=0.41.0", features = ["hooks", "fallible_uint"] }
+blake3 = "1.5"
+clap = { version = "4.5", features = ["derive"] }
+crossterm = { version = "=0.29.0" }
+fs2 = "0.4"
+globset = "0.4"
+ratatui = { version = "=0.30.0" }
+# Campaign row ids and task tables in the query stores; already vendored and locked (tracing-subscriber).
+# Only the direct edge is new.
+regex = "1.11"
+rmp-serde = "1.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_bytes = "0.11"
+serde_json = "1.0"
+thiserror = "2.0"
+# The status line shows the session start in local time; std has no time zones and unsafe is forbidden.
+# Already in the lock with local-offset (num_threads, libc); only the direct edge is new.
+time = { version = "0.3", features = ["local-offset"] }
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+uuid = { version = "1.11", features = ["serde", "v4"] }
+
+[dev-dependencies]
+tempfile = "3.14"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "allow"
+
+[[bin]]
+name = "lorengine-light-store"
+path = "src/bin/lorengine_light_store.rs"
+
+[[bin]]
+name = "lorengine-instant-hook"
+path = "src/bin/lorengine_instant_hook.rs"
+
+[[bin]]
+name = "lorengine-status"
+path = "src/bin/lorengine_status.rs"

@@ -1,0 +1,18 @@
+{
+ "excluded_empty_transcripts": [
+  "voice/2026-09-20-2026-09-20-08_34/transcript.json",
+  "voice/2026-09-20-2026-09-20-08_49/transcript.json",
+  "voice/2026-09-20-2026-09-20-09_26/transcript.json",
+  "voice/2026-09-20-2026-09-20-09_32/transcript.json"
+ ],
+ "excluded_no_microphone_segments": [
+  "voice/2026-09-20-2026-09-20-09_23/transcript.json",
+  "voice/2026-09-20-2026-09-20-09_24/transcript.json"
+ ],
+ "excluded_by_product_refusal": [
+  {
+   "file": "voice/2026-10-01-2026-10-01-10_04/transcript.json",
+   "reason": "distinct record locators collide under frozen chunk identity in voice/2026-10-01-2026-10-01-10_04/transcript.json; original-owner identity revision required"
+  }
+ ]
+}

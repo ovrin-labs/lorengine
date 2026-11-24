@@ -1,0 +1,14 @@
+schema: ovrin.registry/jurisdictions/v1
+root_kind: user_home
+roots:
+  00_constitution: identity, principles, and durable commitments
+  01_governance: operating laws, cross-ecosystem protocols, global registries, and fixed governance records
+  02_divisions: owners, unmoved projects, methodologies, and research programs
+  02A_ovrin: OVRIN namespace at 02A_ovrin/namespace and distro_os at 02A_ovrin/distro_os
+  02B_citium: Citium research at 02B_citium/research and methodology at 02B_citium/methodology and gxst at 02B_citium/gxst and phod at 02B_citium/phod and enzo at 02B_citium/enzo
+  02C_zavent: Zavent zpectre at 02C_zavent/zpectre and zetl at 02C_zavent/zetl and hymdlr at 02C_zavent/hymdlr and zerde at 02C_zavent/zerde and zavent_sheets at 02C_zavent/zavent_sheets
+  03_surface: brand, public content, design, commercial, community, infrastructure, and sites
+  04_memory: evidence, records, context, and preserved observations
+  80_stratum: shared foundations, agents, tools, models, libraries, packages, scripts, templates, and reconstruction contracts
+  90_archive: material deliberately retired from active institutional surfaces
+  docs: central project documentation and institutional admission/development plane

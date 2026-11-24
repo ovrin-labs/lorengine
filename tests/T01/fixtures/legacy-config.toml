@@ -1,0 +1,5 @@
+[corpus]
+roots=["src"]
+[embedding]
+backend="hashing"
+dimensions=64

@@ -1,0 +1,25 @@
+{
+  "segments": [
+    {
+      "id": 0,
+      "start_ms": 0,
+      "end_ms": 7551,
+      "text": "Synthetic orchard note 9. Inspect the irrigation valve and record the measured result.",
+      "source": "microphone",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 0
+    },
+    {
+      "id": 0,
+      "start_ms": 0,
+      "end_ms": 6144,
+      "text": "Synthetic orchard note 10. Inspect the irrigation valve and record the measured result.",
+      "source": "loopback",
+      "speaker_id": "Example speaker",
+      "confidence": 1.0,
+      "chunk_id": 1
+    }
+  ],
+  "total_chunks": 2
+}

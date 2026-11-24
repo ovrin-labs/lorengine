@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "original_path": "/example/operator/.codex/sessions/2026/10/01/rollout-2026-10-01T08-33-57-76e4b456-1839-561b-913d-21f55a50cc7a.jsonl",
+  "original_full_sha256": "f435dc1e1657b28828f775fff565f9bd38a397950ab5f9f38189280118c04ed1",
+  "original_full_bytes": 12019299,
+  "original_full_lines": 1029,
+  "copied_path": "native.jsonl",
+  "copied_sha256": "ce1af3e7e599c29bfe753f2e30ba04cee7455a2018916009598c3d60573e135c",
+  "copied_bytes": 99397,
+  "original_line_range_inclusive": [
+    1,
+    9
+  ],
+  "original_byte_range_half_open": [
+    0,
+    99397
+  ],
+  "full_original": false,
+  "bounded_contiguous_excerpt": true,
+  "before": {
+    "st_dev": 56,
+    "st_ino": 8201402,
+    "st_size": 12019299,
+    "st_mtime_ns": 1790865301206210901
+  },
+  "after": {
+    "st_dev": 56,
+    "st_ino": 8201402,
+    "st_size": 12019299,
+    "st_mtime_ns": 1790865301206210901
+  },
+  "source_unchanged": true,
+  "verification": {
+    "original_re_read_sha256": "f435dc1e1657b28828f775fff565f9bd38a397950ab5f9f38189280118c04ed1",
+    "copied_equals_exact_original_byte_slice": true,
+    "all_copied_records_parse": true,
+    "record_count": 9
+  },
+  "native_session_id": "76e4b456-1839-561b-913d-21f55a50cc7a",
+  "native_turn_ids": [
+    "5ccb683b-5211-5a7a-a00a-3e7161b40725"
+  ],
+  "records": [
+    {
+      "original_line": 1,
+      "excerpt_line": 1,
+      "byte_range_half_open": [
+        0,
+        22696
+      ],
+      "type": "session_meta",
+      "payload_type": null,
+      "role": null,
+      "id": "76e4b456-1839-561b-913d-21f55a50cc7a",
+      "cwd": "/example/operator"
+    },
+    {
+      "original_line": 2,
+      "excerpt_line": 2,
+      "byte_range_half_open": [
+        22696,
+        22995
+      ],
+      "type": "event_msg",
+      "payload_type": "task_started",
+      "role": null,
+      "turn_id": "5ccb683b-5211-5a7a-a00a-3e7161b40725"
+    },
+    {
+      "original_line": 3,
+      "excerpt_line": 3,
+      "byte_range_half_open": [
+        22995,
+        59651
+      ],
+      "type": "response_item",
+      "payload_type": "message",
+      "role": "developer",
+      "id": "msg_063f4c39-e586-5e21-9342-a4517e1b71e2"
+    },
+    {
+      "original_line": 4,
+      "excerpt_line": 4,
+      "byte_range_half_open": [
+        59651,
+        62516
+      ],
+      "type": "response_item",
+      "payload_type": "message",
+      "role": "developer",
+      "id": "msg_bcac901e-7110-5517-ab96-7d4db2ae1de0"
+    },
+    {
+      "original_line": 5,
+      "excerpt_line": 5,
+      "byte_range_half_open": [
+        62516,
+        63187
+      ],
+      "type": "response_item",
+      "payload_type": "message",
+      "role": "developer",
+      "id": "msg_d6a37ab8-6c86-56a0-97e3-f78203e529c4"
+    },
+    {
+      "original_line": 6,
+      "excerpt_line": 6,
+      "byte_range_half_open": [
+        63187,
+        73095
+      ],
+      "type": "response_item",
+      "payload_type": "message",
+      "role": "user",
+      "id": "msg_e906a54d-3579-5326-920f-f1195a2c2aed"
+    },
+    {
+      "original_line": 7,
+      "excerpt_line": 7,
+      "byte_range_half_open": [
+        73095,
+        96527
+      ],
+      "type": "world_state",
+      "payload_type": null,
+      "role": null
+    },
+    {
+      "original_line": 8,
+      "excerpt_line": 8,
+      "byte_range_half_open": [
+        96527,
+        98556
+      ],
+      "type": "turn_context",
+      "payload_type": null,
+      "role": null,
+      "turn_id": "5ccb683b-5211-5a7a-a00a-3e7161b40725",
+      "cwd": "/example/operator",
+      "model": "gpt-6-astra",
+      "effort": "medium"
+    },
+    {
+      "original_line": 9,
+      "excerpt_line": 9,
+      "byte_range_half_open": [
+        98556,
+        99397
+      ],
+      "type": "response_item",
+      "payload_type": "message",
+      "role": "user",
+      "id": "msg_b5c1a713-e323-5103-991f-45b07177e251"
+    }
+  ],
+  "identity_limits": [
+    "Records before the first turn_context are not assigned an invented turn ID.",
+    "The observed turn_context identifies its own following user record; no absent payload IDs are synthesized.",
+    "Model/effort in this historical sample describe its original session, not this worker."
+  ],
+  "verification_recipe": "Read exact original bytes twice; compare dev/inode/size/mtime_ns and full SHA256; copy lines 1..9 retaining newline bytes; assert copied bytes equal original[0:copied_bytes]; decode each JSON record; retain IDs only when explicitly present."
+}

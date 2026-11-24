@@ -1,0 +1,53 @@
+schema: ovrin.registry/document_types/v1
+types:
+- anchor
+- architecture
+- case_study
+- charter
+- chronicle
+- contract
+- covenant
+- decision_record
+- doctrine
+- document
+- front_door
+- idea
+- index
+- law
+- lexicon
+- manifesto
+- methodology
+- operations
+- plan
+- principles
+- protocol
+- record
+- registry
+- research
+- roadmap
+- skill
+- specification
+- verification
+- content_map
+material_classes:
+- authored_source
+- record
+- generated
+- runtime_state
+authority:
+- non_governing
+- advisory
+- evidentiary
+- operational
+- governing
+maturity:
+- draft
+- working
+- candidate
+- ratified
+- superseded
+- archived
+visibility:
+- private
+- internal
+- public

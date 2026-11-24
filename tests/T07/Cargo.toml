@@ -1,0 +1,14 @@
+[package]
+name = "lorengine-t07-integrated-checks"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+lorengine = { path = "../.." }
+serde_json = "1"
+fs2 = "0.4"
+[[bin]]
+name = "t07-process"
+path = "../T05/process.rs"
+[[test]]
+name = "owned_lifecycle"
+path = "lifecycle.rs"
