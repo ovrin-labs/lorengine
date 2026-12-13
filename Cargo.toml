@@ -5,7 +5,7 @@ edition = "2021"
 rust-version = "1.94"
 description = "Local-first, authority-aware semantic context engine"
 license = "Apache-2.0"
-authors = ["ovrinco <contributing@ovrinlabs.ca>"]
+authors = ["ovrin-labs <contributing@ovrinlabs.ca>"]
 publish = false
 autobins = false
 
